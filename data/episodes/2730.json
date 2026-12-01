@@ -1,0 +1,545 @@
+{
+  "schemaVersion": 1,
+  "number": 2730,
+  "guid": "508687d2-dd76-11f1-9f87-cb247590e2ac",
+  "title": "Should You Still Learn English?",
+  "subtitle": "",
+  "pubDate": "2026-11-30T06:00:00",
+  "durationSec": 1087,
+  "audioUrl": "https://traffic.megaphone.fm/ALLE6492701799.mp3",
+  "episodeUrl": "https://www.allearsenglish.com/",
+  "blogUrl": null,
+  "transcriptSource": "whisper:small.en",
+  "items": [
+    {
+      "id": "speak-someone-s-language",
+      "text": "speak someone's language",
+      "display": "speak someone's language",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 9,
+      "pos": "verb",
+      "ipa": null,
+      "tags": [
+        "idiomatic"
+      ],
+      "meaningEn": "To speak about concerns, feelings, ideas, etc. which someone understands well and can relate to intimately.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "谈论人们非常理解并能与亲密关系密切的关切、感情、想法等等。",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 496.68,
+          "end": 499.58,
+          "sentence": "to speaking another language that I want to experience",
+          "sentenceZh": "讲另一种语言,我想体验",
+          "sentenceZhSource": "mt",
+          "answer": "speaking another language",
+          "answerStart": 3,
+          "answerEnd": 28,
+          "answerForm": "other"
+        },
+        {
+          "start": 535.24,
+          "end": 538.36,
+          "sentence": "So speaking someone's language shows respect and effort, right?",
+          "sentenceZh": "所以说某人的语言 显示了尊重和努力,对不对?",
+          "sentenceZhSource": "mt",
+          "answer": "speaking someone's language",
+          "answerStart": 3,
+          "answerEnd": 30,
+          "answerForm": "ing"
+        }
+      ],
+      "inflections": {
+        "base": "speak someone's language",
+        "past": "spoke someone's language",
+        "ing": "speaking someone's language",
+        "pp": "spoken someone's language",
+        "s3": "speaks someone's language"
+      },
+      "examples": [
+        "\"When I'm with you I seem to get back to my natural conditions—the conditions in which I can live and work.\" . . . He turned to her eagerly. \"You're the only one, Lois, who knows what I mean—who can speak my language.\"",
+        "Mr. Dole, a Republican from neighboring Kansas who made more than a dozen trips to Iowa last year is, according to Calvin O. Hultman, Republican leader of the State Senate, \"one of us - he speaks our language.\""
+      ],
+      "synonyms": [],
+      "concept": false,
+      "rank": 1
+    },
+    {
+      "id": "oh-my-gosh",
+      "text": "oh my gosh",
+      "display": "oh my gosh",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 7,
+      "pos": "intj",
+      "ipa": null,
+      "tags": [
+        "idiomatic"
+      ],
+      "meaningEn": "oh my God!",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "哦,我的上帝!",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 330.6,
+          "end": 331.44,
+          "sentence": "Oh my gosh.",
+          "sentenceZh": "哦,我的天哪。",
+          "sentenceZhSource": "mt",
+          "answer": "Oh my gosh",
+          "answerStart": 0,
+          "answerEnd": 10,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "oh my gosh"
+      },
+      "examples": [],
+      "synonyms": [],
+      "concept": false,
+      "rank": 2
+    }
+  ],
+  "distractors": [
+    {
+      "text": "speak for",
+      "pos": "verb",
+      "meaningEn": "To speak on somebody's behalf.",
+      "meaningZh": "代表某人发言。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak for",
+        "past": "spoke for",
+        "ing": "speaking for",
+        "pp": "spoken for",
+        "s3": "speaks for"
+      }
+    },
+    {
+      "text": "speak to",
+      "pos": "verb",
+      "meaningEn": "To give evidence regarding something; to attest or provide evidence for; to bespeak.",
+      "meaningZh": "提供关于某事的证据;证明或提供证据;否认。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak to",
+        "past": "spoke to",
+        "ing": "speaking to",
+        "pp": "spoken to",
+        "s3": "speaks to"
+      }
+    },
+    {
+      "text": "speak up",
+      "pos": "verb",
+      "meaningEn": "To talk more loudly or clearly.",
+      "meaningZh": "说得更大声 或更清楚。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak up",
+        "past": "spoke up",
+        "ing": "speaking up",
+        "pp": "spoken up",
+        "s3": "speaks up"
+      }
+    },
+    {
+      "text": "speak by the card",
+      "pos": "verb",
+      "meaningEn": "To speak from accurate information, without guessing.",
+      "meaningZh": "从准确的信息说话, 毫不猜测。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak by the card",
+        "past": "spoke by the card",
+        "ing": "speaking by the card",
+        "pp": "spoken by the card",
+        "s3": "speaks by the card"
+      }
+    },
+    {
+      "text": "speak down to",
+      "pos": "verb",
+      "meaningEn": "To speak to another person in a demeaning or patronizing way.",
+      "meaningZh": "以贬低或傲慢的方式与他人交谈。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak down to",
+        "past": "spoke down to",
+        "ing": "speaking down to",
+        "pp": "spoken down to",
+        "s3": "speaks down to"
+      }
+    },
+    {
+      "text": "speak highly",
+      "pos": "verb",
+      "meaningEn": "To praise.",
+      "meaningZh": "赞美",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak highly",
+        "past": "spoke highly",
+        "ing": "speaking highly",
+        "pp": "spoken highly",
+        "s3": "speaks highly"
+      }
+    },
+    {
+      "text": "speak ill of",
+      "pos": "verb",
+      "meaningEn": "To vilify; to defame; to criticize.",
+      "meaningZh": "诽谤;诽谤;批评。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak ill of",
+        "past": "spoke ill of",
+        "ing": "speaking ill of",
+        "pp": "spoken ill of",
+        "s3": "speaks ill of"
+      }
+    },
+    {
+      "text": "speak like a book",
+      "pos": "verb",
+      "meaningEn": "To talk pedantically, or using excessively difficult or literary words.",
+      "meaningZh": "生动地谈论,或使用过于困难或文学语言。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak like a book",
+        "past": "spoke like a book",
+        "ing": "speaking like a book",
+        "pp": "spoken like a book",
+        "s3": "speaks like a book"
+      }
+    },
+    {
+      "text": "speak of",
+      "pos": "verb",
+      "meaningEn": "To bespeak; show; indicate; foretell; suggest; speak to.",
+      "meaningZh": "要说; 显示; 显示; 标明; 预言; 建议; 说话 。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak of",
+        "past": "spoke of",
+        "ing": "speaking of",
+        "pp": "spoken of",
+        "s3": "speaks of"
+      }
+    },
+    {
+      "text": "speak one's conscience",
+      "pos": "verb",
+      "meaningEn": "To give one's frank and honest opinion.",
+      "meaningZh": "给出一个坦率和诚实的意见。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak one's conscience",
+        "past": "spoke one's conscience",
+        "ing": "speaking one's conscience",
+        "pp": "spoken one's conscience",
+        "s3": "speaks one's conscience"
+      }
+    },
+    {
+      "text": "speak one's mind",
+      "pos": "verb",
+      "meaningEn": "To state one's thoughts or opinions honestly or frankly.",
+      "meaningZh": "诚实或坦率地表达自己的想法或观点。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak one's mind",
+        "past": "spoke one's mind",
+        "ing": "speaking one's mind",
+        "pp": "spoken one's mind",
+        "s3": "speaks one's mind"
+      }
+    },
+    {
+      "text": "speak out",
+      "pos": "verb",
+      "meaningEn": "To assert or promote one's opinion; to make one's thoughts known.",
+      "meaningZh": "主张或促进自己的意见;宣传自己的思想。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak out",
+        "past": "spoke out",
+        "ing": "speaking out",
+        "pp": "spoken out",
+        "s3": "speaks out"
+      }
+    },
+    {
+      "text": "accept",
+      "pos": "verb",
+      "meaningEn": "To receive, especially with a consent, with favour, or with approval.",
+      "meaningZh": "接受；承认；同意",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "accept",
+        "pp": "accepted",
+        "past": "accepted",
+        "ing": "accepting",
+        "s3": "accepts"
+      }
+    },
+    {
+      "text": "add",
+      "pos": "verb",
+      "meaningEn": "To join or unite so as to increase the number, augment the quantity, or enlarge the magnitude, or so as to form into one aggregate.",
+      "meaningZh": "增加；添加；附带说明",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "add",
+        "past": "added",
+        "pp": "added",
+        "ing": "adding",
+        "s3": "adds"
+      }
+    },
+    {
+      "text": "agree",
+      "pos": "verb",
+      "meaningEn": "To be in harmony about an opinion, statement, or action; to have a consistent idea between two or more people.",
+      "meaningZh": "同意；赞成；应允",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "agree",
+        "pp": "agreed",
+        "past": "agreed",
+        "s3": "agrees",
+        "ing": "agreeing"
+      }
+    },
+    {
+      "text": "allow",
+      "pos": "verb",
+      "meaningEn": "To let one have as a suitable share of something.",
+      "meaningZh": "允许；同意给予；承认",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "allow",
+        "pp": "allowed",
+        "ing": "allowing",
+        "s3": "allows",
+        "past": "allowed"
+      }
+    },
+    {
+      "text": "appear",
+      "pos": "verb",
+      "meaningEn": "To come or be in sight; to be in view; to become visible.",
+      "meaningZh": "出现；显得；来到",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "appear",
+        "past": "appeared",
+        "s3": "appears",
+        "ing": "appearing",
+        "pp": "appeared"
+      }
+    },
+    {
+      "text": "approach",
+      "pos": "verb",
+      "meaningEn": "To come or go near, in place or time; to move toward; to advance nearer; to draw nigh.",
+      "meaningZh": "接近；入门；接近",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "approach",
+        "plural": "approaches",
+        "past": "approached",
+        "ing": "approaching",
+        "pp": "approached",
+        "s3": "approaches"
+      }
+    },
+    {
+      "text": "argue",
+      "pos": "verb",
+      "meaningEn": "To show grounds for concluding; to indicate, imply.",
+      "meaningZh": "提出理由；争论；辩论",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "argue",
+        "pp": "argued",
+        "past": "argued",
+        "s3": "argues",
+        "ing": "arguing"
+      }
+    },
+    {
+      "text": "arrive",
+      "pos": "verb",
+      "meaningEn": "To reach; to get to a certain place.",
+      "meaningZh": "到达；抵达",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "arrive",
+        "past": "arrived",
+        "pp": "arrived",
+        "ing": "arriving",
+        "s3": "arrives"
+      }
+    },
+    {
+      "text": "ask",
+      "pos": "verb",
+      "meaningEn": "To request.",
+      "meaningZh": "问；要求；问",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "ask",
+        "past": "asked",
+        "pp": "asked",
+        "ing": "asking",
+        "s3": "asks"
+      }
+    },
+    {
+      "text": "avoid",
+      "pos": "verb",
+      "meaningEn": "To try not to meet or communicate with; to shun.",
+      "meaningZh": "避免；防止；撤消",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "avoid",
+        "pp": "avoided",
+        "ing": "avoiding",
+        "past": "avoided",
+        "s3": "avoids"
+      }
+    },
+    {
+      "text": "be",
+      "pos": "verb",
+      "meaningEn": "Used with past participles of verbs to form the passive voice.",
+      "meaningZh": "是；表示；在",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "be",
+        "past": "was",
+        "s3": "is",
+        "pp": "been",
+        "ing": "being"
+      }
+    },
+    {
+      "text": "become",
+      "pos": "verb",
+      "meaningEn": "begin to be; turn into.",
+      "meaningZh": "变成；变得；适合",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "become",
+        "past": "became",
+        "pp": "become",
+        "s3": "becomes",
+        "ing": "becoming"
+      }
+    },
+    {
+      "text": "begin",
+      "pos": "verb",
+      "meaningEn": "To start, to initiate or take the first step into something.",
+      "meaningZh": "开始",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "begin",
+        "past": "began",
+        "ing": "beginning",
+        "pp": "begun",
+        "s3": "begins"
+      }
+    },
+    {
+      "text": "believe",
+      "pos": "verb",
+      "meaningEn": "To accept as true, particularly without absolute certainty.",
+      "meaningZh": "相信",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "believe",
+        "past": "believed",
+        "s3": "believes",
+        "pp": "believed",
+        "ing": "believing"
+      }
+    },
+    {
+      "text": "break",
+      "pos": "verb",
+      "meaningEn": "To separate into two or more pieces, to fracture or crack, by a process that cannot easily be reversed for reassembly.",
+      "meaningZh": "休息；中断；破裂处",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "break",
+        "past": "broke",
+        "pp": "broken",
+        "ing": "breaking",
+        "s3": "breaks",
+        "plural": "breaks"
+      }
+    },
+    {
+      "text": "bring",
+      "pos": "verb",
+      "meaningEn": "To transport toward somebody/somewhere.",
+      "meaningZh": "带来；产生；促使",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "bring",
+        "pp": "brought",
+        "past": "brought",
+        "ing": "bringing",
+        "s3": "brings"
+      }
+    },
+    {
+      "text": "build",
+      "pos": "verb",
+      "meaningEn": "To form by combining materials or parts.",
+      "meaningZh": "建立；建筑；构造",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "build",
+        "pp": "built",
+        "ing": "building",
+        "past": "built",
+        "s3": "builds"
+      }
+    },
+    {
+      "text": "buy",
+      "pos": "verb",
+      "meaningEn": "To obtain in exchange for money or goods.",
+      "meaningZh": "买；获得；买",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "buy",
+        "past": "bought",
+        "ing": "buying",
+        "pp": "bought",
+        "s3": "buys",
+        "plural": "buys"
+      }
+    }
+  ],
+  "generator": {
+    "version": "1.0.0",
+    "builtAt": "2026-12-01T00:06:41.483338Z",
+    "lexicons": {
+      "kaikki": "kaikki_en_mini.jsonl",
+      "ecdict": "ecdict.csv"
+    },
+    "mt": "opus-mt-en-zh (CTranslate2, offline)"
+  }
+}

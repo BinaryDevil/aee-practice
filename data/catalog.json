@@ -1,6 +1,12 @@
 {
-  "generatedAt": "2026-11-29T19:14:48.147898Z",
+  "generatedAt": "2026-12-01T00:06:45.562068Z",
   "episodes": [
+    {
+      "number": 2730,
+      "title": "Should You Still Learn English?",
+      "pubDate": "2026-11-30T06:00:00",
+      "durationSec": 1087
+    },
     {
       "number": 2729,
       "title": "Are You Still Wondering How to Use Yet and Already?",
@@ -354,12 +360,6 @@
       "title": "Splash Into Summer Part 4: How’s Your Summer Going?",
       "pubDate": "2026-08-18T05:00:00",
       "durationSec": 855
-    },
-    {
-      "number": 2670,
-      "title": "Spill It! 4 Ways to Share Secrets in English",
-      "pubDate": "2026-08-17T05:00:00",
-      "durationSec": 1202
     }
   ]
 }
