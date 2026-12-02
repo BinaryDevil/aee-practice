@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T00:06:45.561638Z",
+  "generatedAt": "2026-12-02T09:05:46.508551Z",
   "episodes": [
+    {
+      "number": 2732,
+      "guid": "831b635c-dd76-11f1-945f-67fc4fc65c5b",
+      "title": "That Is Too Cute! How to Add Extra Energy to Your Reactions",
+      "pubDate": "2026-12-02T06:00:00",
+      "durationSec": 1038,
+      "itemCount": 1,
+      "hasBlog": false,
+      "file": "episodes/2732.json"
+    },
+    {
+      "number": 2731,
+      "guid": "6f4434ee-dd76-11f1-93f9-8b9bec7f5d1a",
+      "title": "How to Tell Self Deprecating Stories in English with Martin Johnston",
+      "pubDate": "2026-12-01T06:00:00",
+      "durationSec": 1353,
+      "itemCount": 2,
+      "hasBlog": false,
+      "file": "episodes/2731.json"
+    },
     {
       "number": 2730,
       "guid": "508687d2-dd76-11f1-9f87-cb247590e2ac",

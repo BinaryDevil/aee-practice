@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 1,
+  "number": 2732,
+  "guid": "831b635c-dd76-11f1-945f-67fc4fc65c5b",
+  "title": "That Is Too Cute! How to Add Extra Energy to Your Reactions",
+  "subtitle": "",
+  "pubDate": "2026-12-02T06:00:00",
+  "durationSec": 1038,
+  "audioUrl": "https://traffic.megaphone.fm/ALLE1062760678.mp3",
+  "episodeUrl": "https://www.allearsenglish.com/",
+  "blogUrl": null,
+  "transcriptSource": "whisper:small.en",
+  "items": [
+    {
+      "id": "that-is",
+      "text": "that is",
+      "display": "that is",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 17,
+      "pos": "adv",
+      "ipa": null,
+      "tags": [],
+      "meaningEn": "In other words; that is to say. Used to introduce a clarification or explanation",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "换句话说,就是说,过去曾提出澄清或解释",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": "(作插入语)那就是",
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 74.42,
+          "end": 78.4,
+          "sentence": "Kid has done recently that is too cute.",
+          "sentenceZh": "小子最近做的太可爱了",
+          "sentenceZhSource": "mt",
+          "answer": "that is",
+          "answerStart": 22,
+          "answerEnd": 29,
+          "answerForm": "base"
+        },
+        {
+          "start": 841.78,
+          "end": 844.38,
+          "sentence": "That is what to say when you didn't get the joke.",
+          "sentenceZh": "当你没有得到笑话的时候,这就是应该说的话。",
+          "sentenceZhSource": "mt",
+          "answer": "That is",
+          "answerStart": 0,
+          "answerEnd": 7,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "that is"
+      },
+      "examples": [
+        "The Brazilian population is multiethnic—that is, it has many ethnicities.",
+        "We have never met —not formally, that is."
+      ],
+      "synonyms": [
+        "that is to say",
+        "i.e.",
+        "better put",
+        "in other words",
+        "put differently"
+      ],
+      "concept": false,
+      "rank": 1
+    }
+  ],
+  "distractors": [
+    {
+      "text": "actually",
+      "pos": "adv",
+      "meaningEn": "In act or in fact; really; in truth; positively.",
+      "meaningZh": "事实上；竟然；如今",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "actually"
+      }
+    },
+    {
+      "text": "after",
+      "pos": "adv",
+      "meaningEn": "Behind; later in time; following.",
+      "meaningZh": "在...之后；由于；在...之后",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "after"
+      }
+    },
+    {
+      "text": "again",
+      "pos": "adv",
+      "meaningEn": "Another time: indicating a repeat of an action.",
+      "meaningZh": "再一次；又；到原处",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "again"
+      }
+    },
+    {
+      "text": "almost",
+      "pos": "adv",
+      "meaningEn": "Very close to, but not quite.",
+      "meaningZh": "几乎；差不多",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "almost"
+      }
+    },
+    {
+      "text": "already",
+      "pos": "adv",
+      "meaningEn": "Prior to some specified time, either past, present, or future; by this time; previously.",
+      "meaningZh": "已经；早已",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "already"
+      }
+    },
+    {
+      "text": "also",
+      "pos": "adv",
+      "meaningEn": "In addition; besides; as well; further; too.",
+      "meaningZh": "也；并且；同样地",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "also"
+      }
+    },
+    {
+      "text": "always",
+      "pos": "adv",
+      "meaningEn": "At all times; throughout all time; since the beginning.",
+      "meaningZh": "总是；始终",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "always"
+      }
+    },
+    {
+      "text": "any",
+      "pos": "adv",
+      "meaningEn": "To even the slightest extent; at all.",
+      "meaningZh": "任何的；任何",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "any"
+      }
+    },
+    {
+      "text": "as",
+      "pos": "adv",
+      "meaningEn": "To such an extent or degree; to the same extent or degree.",
+      "meaningZh": "同样地；例如；做为",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "as"
+      }
+    },
+    {
+      "text": "away",
+      "pos": "adv",
+      "meaningEn": "From a place, hence.",
+      "meaningZh": "离去",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "away"
+      }
+    },
+    {
+      "text": "down",
+      "pos": "adv",
+      "meaningEn": "From a higher position to a lower one; downwards.",
+      "meaningZh": "向下的；下；下去",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "down",
+        "plural": "downs",
+        "ing": "downing",
+        "past": "downed",
+        "s3": "downs",
+        "pp": "downed"
+      }
+    },
+    {
+      "text": "finally",
+      "pos": "adv",
+      "meaningEn": "At the end or conclusion; ultimately.",
+      "meaningZh": "最后；终于",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "finally"
+      }
+    },
+    {
+      "text": "here",
+      "pos": "adv",
+      "meaningEn": "In, on, or at this place; compare there.",
+      "meaningZh": "在这里；此时；这里",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "here"
+      }
+    },
+    {
+      "text": "how",
+      "pos": "adv",
+      "meaningEn": "To what degree or extent.",
+      "meaningZh": "如何；怎样；多少",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "how"
+      }
+    },
+    {
+      "text": "however",
+      "pos": "adv",
+      "meaningEn": "Nevertheless; yet, still; in spite of that.",
+      "meaningZh": "然而；无论如何；究竟怎样",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "however"
+      }
+    },
+    {
+      "text": "maybe",
+      "pos": "adv",
+      "meaningEn": "Perhaps, possibly.",
+      "meaningZh": "也许；大概；可能性",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "maybe"
+      }
+    },
+    {
+      "text": "more",
+      "pos": "adv",
+      "meaningEn": "To a greater degree or extent.",
+      "meaningZh": "更多；多的；程度较大的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "more"
+      }
+    },
+    {
+      "text": "most",
+      "pos": "adv",
+      "meaningEn": "Forms the superlative of many adjectives.",
+      "meaningZh": "最多；最大；大多数的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "most"
+      }
+    },
+    {
+      "text": "never",
+      "pos": "adv",
+      "meaningEn": "At no time; on no occasion; in no circumstance.",
+      "meaningZh": "从不；决不；不曾",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "never"
+      }
+    },
+    {
+      "text": "not",
+      "pos": "adv",
+      "meaningEn": "Negates the meaning of the modified verb.",
+      "meaningZh": "不；非；未",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "not"
+      }
+    },
+    {
+      "text": "off",
+      "pos": "adv",
+      "meaningEn": "In a direction away from the speaker or other reference point.",
+      "meaningZh": "关着的；不再生效的；处于...境况的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "off",
+        "ing": "offing",
+        "past": "offed",
+        "s3": "offs",
+        "pp": "offed"
+      }
+    },
+    {
+      "text": "often",
+      "pos": "adv",
+      "meaningEn": "Frequently; many times on different occasions.",
+      "meaningZh": "时常；常常",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "often"
+      }
+    },
+    {
+      "text": "once",
+      "pos": "adv",
+      "meaningEn": "One and only one time.",
+      "meaningZh": "一次；曾经；一旦",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "once"
+      }
+    },
+    {
+      "text": "out",
+      "pos": "adv",
+      "meaningEn": "Away from the inside or centre.",
+      "meaningZh": "外面的；熄灭的；结束的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "out",
+        "ing": "outing",
+        "past": "outed",
+        "s3": "outs",
+        "pp": "outed"
+      }
+    },
+    {
+      "text": "perhaps",
+      "pos": "adv",
+      "meaningEn": "Possibly.",
+      "meaningZh": "也许；大概",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "perhaps"
+      }
+    },
+    {
+      "text": "probably",
+      "pos": "adv",
+      "meaningEn": "In all likelihood.",
+      "meaningZh": "大概；或许",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "probably"
+      }
+    },
+    {
+      "text": "really",
+      "pos": "adv",
+      "meaningEn": "In a way or manner that is real, not unreal.",
+      "meaningZh": "实际上；真实地；实在",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "really"
+      }
+    },
+    {
+      "text": "since",
+      "pos": "adv",
+      "meaningEn": "From a specified time in the past.",
+      "meaningZh": "自...以后；自...以来；自那时以后",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "since"
+      }
+    },
+    {
+      "text": "so",
+      "pos": "adv",
+      "meaningEn": "To the extent.",
+      "meaningZh": "如此；如是；如...那样",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "so"
+      }
+    },
+    {
+      "text": "sometimes",
+      "pos": "adv",
+      "meaningEn": "On some occasions, over some periods, or in certain circumstances, but not always.",
+      "meaningZh": "有时；时常；往往",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "sometimes"
+      }
+    }
+  ],
+  "generator": {
+    "version": "1.0.0",
+    "builtAt": "2026-12-02T09:01:48.289767Z",
+    "lexicons": {
+      "kaikki": "kaikki_en_mini.jsonl",
+      "ecdict": "ecdict.csv"
+    },
+    "mt": "opus-mt-en-zh (CTranslate2, offline)"
+  }
+}

@@ -1,0 +1,519 @@
+{
+  "schemaVersion": 1,
+  "number": 2731,
+  "guid": "6f4434ee-dd76-11f1-93f9-8b9bec7f5d1a",
+  "title": "How to Tell Self Deprecating Stories in English with Martin Johnston",
+  "subtitle": "",
+  "pubDate": "2026-12-01T06:00:00",
+  "durationSec": 1353,
+  "audioUrl": "https://traffic.megaphone.fm/ALLE5053431912.mp3",
+  "episodeUrl": "https://www.allearsenglish.com/",
+  "blogUrl": null,
+  "transcriptSource": "whisper:small.en",
+  "items": [
+    {
+      "id": "have-got",
+      "text": "have got",
+      "display": "have got",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 12,
+      "pos": "verb",
+      "ipa": "hæv gɔt",
+      "tags": [
+        "idiomatic"
+      ],
+      "meaningEn": "To be obliged or obligated; must, have to, got to",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "有义务或义务;必须、必须、必须、",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": "拥有",
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 311.13,
+          "end": 316.81,
+          "sentence": "…if I imagine if I just come on here and said, oh, you know what, I've got so much money",
+          "sentenceZh": "...如果我想,如果我只是来这里 说,哦,你知道吗, 我有这么多的钱",
+          "sentenceZhSource": "mt",
+          "answer": "'ve got",
+          "answerStart": 67,
+          "answerEnd": 74,
+          "answerForm": "other"
+        },
+        {
+          "start": 680.45,
+          "end": 685.21,
+          "sentence": "…enjoy hearing about something that I've done well if I said I've got a promotion at work.",
+          "sentenceZh": "很高兴听到一些我做得好的事情 如果我说我的工作升职了",
+          "sentenceZhSource": "mt",
+          "answer": "'ve got",
+          "answerStart": 62,
+          "answerEnd": 69,
+          "answerForm": "other"
+        }
+      ],
+      "inflections": {
+        "base": "have got",
+        "ing": "having got",
+        "past": "had got",
+        "s3": "has got",
+        "pp": "had got"
+      },
+      "examples": [
+        "I have got to do my homework."
+      ],
+      "synonyms": [],
+      "concept": false,
+      "rank": 1
+    },
+    {
+      "id": "when-it-comes-to",
+      "text": "when it comes to",
+      "display": "when it comes to",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 7,
+      "pos": "prep",
+      "ipa": null,
+      "tags": [
+        "idiomatic"
+      ],
+      "meaningEn": "as for; with regard to",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "相对于; 相对于",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 359.17,
+          "end": 366.43,
+          "sentence": "…how we like to teach English broadly, but it works so powerfully when it comes to humor and stories.",
+          "sentenceZh": "......我们喜欢广泛教授英语, 但是在幽默和故事方面, 它的功能非常强大。",
+          "sentenceZhSource": "mt",
+          "answer": "when it comes to",
+          "answerStart": 66,
+          "answerEnd": 82,
+          "answerForm": "base"
+        },
+        {
+          "start": 1195.51,
+          "end": 1200.61,
+          "sentence": "Any final takeaway for our listeners when it comes to choosing the kind of humor they go for in English?",
+          "sentenceZh": "我们的听众在选择英语的幽默时 最终会有什么收获吗?",
+          "sentenceZhSource": "mt",
+          "answer": "when it comes to",
+          "answerStart": 37,
+          "answerEnd": 53,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "when it comes to"
+      },
+      "examples": [
+        "I’d prefer to keep things straightforward and stick in the lovely, tasty yolks, too. After all, there’s no such thing as too rich when it comes to brownies.",
+        "Researchers believe automated coupling would save time and cost, but there are questions about the return on investment when it comes to retrofitting old wagons."
+      ],
+      "synonyms": [],
+      "concept": false,
+      "rank": 2
+    }
+  ],
+  "distractors": [
+    {
+      "text": "have on",
+      "pos": "verb",
+      "meaningEn": "To be wearing.",
+      "meaningZh": "穿戴。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "have on",
+        "ing": "having on",
+        "past": "had on",
+        "s3": "has on",
+        "pp": "had on"
+      }
+    },
+    {
+      "text": "have it",
+      "pos": "verb",
+      "meaningEn": "To state or hold as true; to insist.",
+      "meaningZh": "声明或坚持真实;坚持。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "have it",
+        "ing": "having it",
+        "past": "had it",
+        "s3": "has it",
+        "pp": "had it"
+      }
+    },
+    {
+      "text": "have a go",
+      "pos": "verb",
+      "meaningEn": "To make an attempt; to try.",
+      "meaningZh": "尝试 尝试 尝试",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "have a go",
+        "ing": "having a go",
+        "past": "had a go",
+        "s3": "has a go",
+        "pp": "had a go"
+      }
+    },
+    {
+      "text": "have a laugh",
+      "pos": "verb",
+      "meaningEn": "To laugh.",
+      "meaningZh": "为了笑。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "have a laugh",
+        "ing": "having a laugh",
+        "past": "had a laugh",
+        "s3": "has a laugh",
+        "pp": "had a laugh"
+      }
+    },
+    {
+      "text": "have a thing",
+      "pos": "verb",
+      "meaningEn": "To be in a casual or illicit romantic relationship.",
+      "meaningZh": "建立临时或非法的浪漫关系",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "have a thing",
+        "ing": "having a thing",
+        "past": "had a thing",
+        "s3": "has a thing",
+        "pp": "had a thing"
+      }
+    },
+    {
+      "text": "have nothing on",
+      "pos": "verb",
+      "meaningEn": "To lack an advantage over, to not be in a better position than, to be nonsuperior to.",
+      "meaningZh": "缺乏优势,没有优势,没有优势 比,没有优势,没有优势,没有优势,没有优势。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "have nothing on",
+        "ing": "having nothing on",
+        "past": "had nothing on",
+        "s3": "has nothing on",
+        "pp": "had nothing on"
+      }
+    },
+    {
+      "text": "have one's eye on",
+      "pos": "verb",
+      "meaningEn": "To watch.",
+      "meaningZh": "观看。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "have one's eye on",
+        "ing": "having one's eye on",
+        "past": "had one's eye on",
+        "s3": "has one's eye on",
+        "pp": "had one's eye on"
+      }
+    },
+    {
+      "text": "have one's name on",
+      "pos": "verb",
+      "meaningEn": "To be reserved for someone.",
+      "meaningZh": "保留给某人",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "have one's name on",
+        "ing": "having one's name on",
+        "past": "had one's name on",
+        "s3": "has one's name on",
+        "pp": "had one's name on"
+      }
+    },
+    {
+      "text": "have one's way",
+      "pos": "verb",
+      "meaningEn": "To obtain the circumstances one wishes for; to do what one wishes to do, or to have others do what one wishes them to do.",
+      "meaningZh": "获得自己想要的环境;做自己想做的事,或让别人做自己想做的事。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "have one's way",
+        "ing": "having one's way",
+        "past": "had one's way",
+        "s3": "has one's way",
+        "pp": "had one's way"
+      }
+    },
+    {
+      "text": "have someone going",
+      "pos": "verb",
+      "meaningEn": "To temporarily convince someone of a falsehood.",
+      "meaningZh": "暂时说服别人相信谎言",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "have someone going",
+        "ing": "having someone going",
+        "past": "had someone going",
+        "s3": "has someone going",
+        "pp": "had someone going"
+      }
+    },
+    {
+      "text": "have a bird",
+      "pos": "verb",
+      "meaningEn": "To freak out; to be shocked or upset.",
+      "meaningZh": "惊慌失措 惊慌失措",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "have a bird",
+        "ing": "having a bird",
+        "past": "had a bird",
+        "s3": "has a bird",
+        "pp": "had a bird"
+      }
+    },
+    {
+      "text": "have a cow",
+      "pos": "verb",
+      "meaningEn": "To get angry; have a fit.",
+      "meaningZh": "生气;发脾气。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "have a cow",
+        "ing": "having a cow",
+        "past": "had a cow",
+        "s3": "has a cow",
+        "pp": "had a cow"
+      }
+    },
+    {
+      "text": "have a fine finger",
+      "pos": "verb",
+      "meaningEn": "To be exceptionally gifted at a task requiring delicate, expert manual dexterity.",
+      "meaningZh": "特别有天赋地完成一项需要精密、精巧的专家手册的任务。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "have a fine finger",
+        "ing": "having a fine finger",
+        "past": "had a fine finger",
+        "s3": "has a fine finger",
+        "pp": "had a fine finger"
+      }
+    },
+    {
+      "text": "about",
+      "pos": "prep",
+      "meaningEn": "In a circle around; all round; on every side of; on the outside of; around.",
+      "meaningZh": "在...周围；大约；有关",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "about"
+      }
+    },
+    {
+      "text": "across",
+      "pos": "prep",
+      "meaningEn": "To, toward, or from the far side of.",
+      "meaningZh": "越过；穿过；与...相交叉",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "across"
+      }
+    },
+    {
+      "text": "add",
+      "pos": "verb",
+      "meaningEn": "To join or unite so as to increase the number, augment the quantity, or enlarge the magnitude, or so as to form into one aggregate.",
+      "meaningZh": "增加；添加；附带说明",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "add",
+        "past": "added",
+        "pp": "added",
+        "ing": "adding",
+        "s3": "adds"
+      }
+    },
+    {
+      "text": "against",
+      "pos": "prep",
+      "meaningEn": "In a contrary direction to.",
+      "meaningZh": "反对；对着；倚靠",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "against"
+      }
+    },
+    {
+      "text": "agree",
+      "pos": "verb",
+      "meaningEn": "To be in harmony about an opinion, statement, or action; to have a consistent idea between two or more people.",
+      "meaningZh": "同意；赞成；应允",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "agree",
+        "pp": "agreed",
+        "past": "agreed",
+        "s3": "agrees",
+        "ing": "agreeing"
+      }
+    },
+    {
+      "text": "allow",
+      "pos": "verb",
+      "meaningEn": "To let one have as a suitable share of something.",
+      "meaningZh": "允许；同意给予；承认",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "allow",
+        "pp": "allowed",
+        "ing": "allowing",
+        "s3": "allows",
+        "past": "allowed"
+      }
+    },
+    {
+      "text": "along",
+      "pos": "prep",
+      "meaningEn": "By the length of; in a line with the length of; lengthwise next to.",
+      "meaningZh": "平行地；向前；沿着",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "along"
+      }
+    },
+    {
+      "text": "among",
+      "pos": "prep",
+      "meaningEn": "Of a person or thing: in the midst of and surrounded by.",
+      "meaningZh": "在...之中",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "among"
+      }
+    },
+    {
+      "text": "appear",
+      "pos": "verb",
+      "meaningEn": "To come or be in sight; to be in view; to become visible.",
+      "meaningZh": "出现；显得；来到",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "appear",
+        "past": "appeared",
+        "s3": "appears",
+        "ing": "appearing",
+        "pp": "appeared"
+      }
+    },
+    {
+      "text": "around",
+      "pos": "prep",
+      "meaningEn": "Forming a circle or closed curve containing.",
+      "meaningZh": "包围；在...周围；四处",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "around"
+      }
+    },
+    {
+      "text": "ask",
+      "pos": "verb",
+      "meaningEn": "To request.",
+      "meaningZh": "问；要求；问",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "ask",
+        "past": "asked",
+        "pp": "asked",
+        "ing": "asking",
+        "s3": "asks"
+      }
+    },
+    {
+      "text": "at",
+      "pos": "prep",
+      "meaningEn": "In, near, or in the general vicinity of.",
+      "meaningZh": "在；向；对",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "at"
+      }
+    },
+    {
+      "text": "be",
+      "pos": "verb",
+      "meaningEn": "Used with past participles of verbs to form the passive voice.",
+      "meaningZh": "是；表示；在",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "be",
+        "past": "was",
+        "s3": "is",
+        "pp": "been",
+        "ing": "being"
+      }
+    },
+    {
+      "text": "become",
+      "pos": "verb",
+      "meaningEn": "begin to be; turn into.",
+      "meaningZh": "变成；变得；适合",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "become",
+        "past": "became",
+        "pp": "become",
+        "s3": "becomes",
+        "ing": "becoming"
+      }
+    },
+    {
+      "text": "before",
+      "pos": "prep",
+      "meaningEn": "Earlier than.",
+      "meaningZh": "在...之前；在...之前；在前",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "before"
+      }
+    },
+    {
+      "text": "begin",
+      "pos": "verb",
+      "meaningEn": "To start, to initiate or take the first step into something.",
+      "meaningZh": "开始",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "begin",
+        "past": "began",
+        "ing": "beginning",
+        "pp": "begun",
+        "s3": "begins"
+      }
+    },
+    {
+      "text": "behind",
+      "pos": "prep",
+      "meaningEn": "At or to the back or far side of.",
+      "meaningZh": "在后地；在...背后",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "behind"
+      }
+    }
+  ],
+  "generator": {
+    "version": "1.0.0",
+    "builtAt": "2026-12-02T09:05:41.780178Z",
+    "lexicons": {
+      "kaikki": "kaikki_en_mini.jsonl",
+      "ecdict": "ecdict.csv"
+    },
+    "mt": "opus-mt-en-zh (CTranslate2, offline)"
+  }
+}

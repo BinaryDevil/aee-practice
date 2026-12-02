@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-01T00:06:45.562068Z",
+  "generatedAt": "2026-12-02T09:05:46.509190Z",
   "episodes": [
+    {
+      "number": 2732,
+      "title": "That Is Too Cute! How to Add Extra Energy to Your Reactions",
+      "pubDate": "2026-12-02T06:00:00",
+      "durationSec": 1038
+    },
+    {
+      "number": 2731,
+      "title": "How to Tell Self Deprecating Stories in English with Martin Johnston",
+      "pubDate": "2026-12-01T06:00:00",
+      "durationSec": 1353
+    },
     {
       "number": 2730,
       "title": "Should You Still Learn English?",
@@ -348,18 +360,6 @@
       "title": "Conversation Coaching Part 1: How Long Should Small Talk Be?",
       "pubDate": "2026-08-20T05:00:00",
       "durationSec": 1453
-    },
-    {
-      "number": 2672,
-      "title": "Looking for a Conversation Topic? Look No Further Than this Tech Tool",
-      "pubDate": "2026-08-19T05:00:00",
-      "durationSec": 1206
-    },
-    {
-      "number": 2671,
-      "title": "Splash Into Summer Part 4: How’s Your Summer Going?",
-      "pubDate": "2026-08-18T05:00:00",
-      "durationSec": 855
     }
   ]
 }
