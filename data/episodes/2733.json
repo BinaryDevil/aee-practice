@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "number": 2733,
+  "guid": "980bd954-dd76-11f1-b989-173ccec51606",
+  "title": "Puzzling Prepositions Part 3: In or On?",
+  "subtitle": "",
+  "pubDate": "2026-12-03T06:00:00",
+  "durationSec": 921,
+  "audioUrl": "https://traffic.megaphone.fm/ALLE3464274539.mp3",
+  "episodeUrl": "https://www.allearsenglish.com/",
+  "blogUrl": null,
+  "transcriptSource": "whisper:small.en",
+  "items": [
+    {
+      "id": "social-media",
+      "text": "social media",
+      "display": "social media",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 13,
+      "pos": "noun",
+      "ipa": "/ˌsowʃal ˈmid͡ʒa/",
+      "tags": [],
+      "meaningEn": "Applications or websites allowing users to share content and communicate with one another through the Internet.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "应用程序或网站使用户能够通过因特网分享内容和相互交流。",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 68.28,
+          "end": 70.86,
+          "sentence": "when talking about social media platforms.",
+          "sentenceZh": "在谈论社交媒体平台时,",
+          "sentenceZhSource": "mt",
+          "answer": "social media",
+          "answerStart": 19,
+          "answerEnd": 31,
+          "answerForm": "base"
+        },
+        {
+          "start": 111.42,
+          "end": 114.3,
+          "sentence": "Do you often read comments on social media?",
+          "sentenceZh": "你经常读到社会媒体的评论吗?",
+          "sentenceZhSource": "mt",
+          "answer": "social media",
+          "answerStart": 30,
+          "answerEnd": 42,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "social media"
+      },
+      "examples": [
+        "The early 21st century saw a huge increase in social media thanks to the widespread availability of the Internet.",
+        "\"By all means we want people to use social media, but we do not want you to use it in ways that will incite violence,\" said Jonathan Toy, Southwark council's head of community safety. \"This remains a big issue for us and without some form of censorship purely focusing on [violent videos], I'm not sure how we can address it.\""
+      ],
+      "synonyms": [],
+      "concept": false,
+      "rank": 1
+    },
+    {
+      "id": "let-oneself-go",
+      "text": "let oneself go",
+      "display": "let oneself go",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 7,
+      "pos": "verb",
+      "ipa": null,
+      "tags": [
+        "idiomatic"
+      ],
+      "meaningEn": "To relax and enjoy oneself without restraint.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "放松和享受,没有克制。",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": "放松",
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 240.38,
+          "end": 242.22,
+          "sentence": "So let's go through these.",
+          "sentenceZh": "所以让我们通过这些。",
+          "sentenceZhSource": "mt",
+          "answer": "let's go",
+          "answerStart": 3,
+          "answerEnd": 11,
+          "answerForm": "other"
+        },
+        {
+          "start": 595.64,
+          "end": 597.04,
+          "sentence": "Toyota, let's go places.",
+          "sentenceZh": "丰田,让我们去的地方。",
+          "sentenceZhSource": "mt",
+          "answer": "let's go",
+          "answerStart": 8,
+          "answerEnd": 16,
+          "answerForm": "other"
+        }
+      ],
+      "inflections": {
+        "base": "let oneself go",
+        "ing": "letting oneself go",
+        "pp": "let oneself go",
+        "past": "let oneself go",
+        "s3": "lets oneself go"
+      },
+      "examples": [
+        "Fill your lungs up, and let it out slowly. Let it out slowly and relax as you exhale. […] Just let yourself go, (name), and relax."
+      ],
+      "synonyms": [],
+      "concept": false,
+      "rank": 2
+    }
+  ],
+  "distractors": [
+    {
+      "text": "media player",
+      "pos": "noun",
+      "meaningEn": "A software application for the playback of audio or video files.",
+      "meaningZh": "播放音频或视频文件的软件应用程序 。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "media player"
+      }
+    },
+    {
+      "text": "media circus",
+      "pos": "noun",
+      "meaningEn": "Excessive and sensationalistic reporting of a news event.",
+      "meaningZh": "新闻报导过度、轰动。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "media circus"
+      }
+    },
+    {
+      "text": "media darling",
+      "pos": "noun",
+      "meaningEn": "A celebrity who is especially popular and who receives frequent and very favorable attention in the news media.",
+      "meaningZh": "一位特别受欢迎的名人,",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "media darling"
+      }
+    },
+    {
+      "text": "media event",
+      "pos": "noun",
+      "meaningEn": "An event conducted for the purpose of gaining publicity in the media.",
+      "meaningZh": "为在媒体上得到宣传而举办的活动。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "media event"
+      }
+    },
+    {
+      "text": "media wasp",
+      "pos": "noun",
+      "meaningEn": "A large European wasp, Dolichovespula media, that became established in Britain in the 1980s",
+      "meaningZh": "1980年代在英国建立的一个大型欧洲黄蜂多利霍夫斯普拉媒体",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "media wasp"
+      }
+    },
+    {
+      "text": "social engineering",
+      "pos": "noun",
+      "meaningEn": "Use of numerical data to inform social programs.",
+      "meaningZh": "利用数字数据为社会方案提供信息。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "social engineering"
+      }
+    },
+    {
+      "text": "social credit",
+      "pos": "noun",
+      "meaningEn": "A political and economic philosophy originated by C. H. Douglas which envisages an \"aristocracy of producers, serving and accredited by a democracy of consumers\".",
+      "meaningZh": "C.H.Douglas的政治和经济哲学起源于C.H. Douglas,它设想“生产者的贵族制,为消费者的民主国家服务并得到其认可”。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "social credit"
+      }
+    },
+    {
+      "text": "social life",
+      "pos": "noun",
+      "meaningEn": "An individual's interpersonal relationships with people within their immediate surroundings or general public.",
+      "meaningZh": "个人与其周围环境中的人或公众的人际关系。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "social life"
+      }
+    },
+    {
+      "text": "social networking",
+      "pos": "noun",
+      "meaningEn": "The interactions among a group of people who share a common interest; The use of social contacts to network.",
+      "meaningZh": "具有共同利益的一群人之间的互动; 利用社会联系建立网络。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "social networking"
+      }
+    },
+    {
+      "text": "social security",
+      "pos": "noun",
+      "meaningEn": "A system whereby the state either through general or specific taxation provides various benefits to help ensure the wellbeing of its citizens.",
+      "meaningZh": "国家通过一般或特定税收制度提供各种福利,帮助确保公民的福祉。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "social security"
+      }
+    },
+    {
+      "text": "social security number",
+      "pos": "noun",
+      "meaningEn": "A corresponding number in other countries.",
+      "meaningZh": "其他国家的相应数字。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "social security number"
+      }
+    },
+    {
+      "text": "social battery",
+      "pos": "noun",
+      "meaningEn": "A notional battery representing one's energy for socializing, with the need to be periodically recharged.",
+      "meaningZh": "代表一个人社交能量的名义电池,需要定期充电。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "social battery"
+      }
+    },
+    {
+      "text": "social capital",
+      "pos": "noun",
+      "meaningEn": "The goodwill, sympathy, and connections created by social interaction within and between social networks.",
+      "meaningZh": "社会网络内部和社会网络之间的社会互动所创造的善意、同情和联系。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "social capital"
+      }
+    },
+    {
+      "text": "social democracy",
+      "pos": "noun",
+      "meaningEn": "A moderate left-wing political philosophy or ideology that aims to achieve socialist goals within a democratic society such as by means of a strong welfare state and nationalisation of private industry.",
+      "meaningZh": "一种温和的左翼政治哲学或意识形态,其目的是在民主社会中实现社会主义目标,例如通过建立强大的福利国家和私营工业国有化。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "social democracy"
+      }
+    },
+    {
+      "text": "social engineer",
+      "pos": "noun",
+      "meaningEn": "One who engages in social engineering.",
+      "meaningZh": "一个从事社会工程的人",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "social engineer"
+      }
+    },
+    {
+      "text": "social imperialism",
+      "pos": "noun",
+      "meaningEn": "The governmental use of imperialism to preserve the domestic social status quo.",
+      "meaningZh": "政府利用帝国主义来维持国内社会现状。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "social imperialism"
+      }
+    },
+    {
+      "text": "social insurance",
+      "pos": "noun",
+      "meaningEn": "Government-mandated provision for the unemployed, injured, disabled, or aged, typically funded by a combination of government spending, individual contributions, and employer contributions.",
+      "meaningZh": "政府规定为失业者、受伤者、残疾人或老年人提供的规定,通常由政府支出、个人缴款和雇主缴款相结合供资。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "social insurance"
+      }
+    },
+    {
+      "text": "ability",
+      "pos": "noun",
+      "meaningEn": "The quality or state of being able; capacity to do or of doing something; having the necessary power.",
+      "meaningZh": "能力；才干",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "ability",
+        "plural": "abilities"
+      }
+    },
+    {
+      "text": "accept",
+      "pos": "verb",
+      "meaningEn": "To receive, especially with a consent, with favour, or with approval.",
+      "meaningZh": "接受；承认；同意",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "accept",
+        "pp": "accepted",
+        "past": "accepted",
+        "ing": "accepting",
+        "s3": "accepts"
+      }
+    },
+    {
+      "text": "action",
+      "pos": "noun",
+      "meaningEn": "The effort of performing or doing something.",
+      "meaningZh": "行动；活动；动作",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "action",
+        "plural": "actions",
+        "ing": "actioning",
+        "past": "actioned",
+        "s3": "actions"
+      }
+    },
+    {
+      "text": "activity",
+      "pos": "noun",
+      "meaningEn": "The state or quality of being active; activeness.",
+      "meaningZh": "活动；行动；活跃",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "activity",
+        "plural": "activities"
+      }
+    },
+    {
+      "text": "add",
+      "pos": "verb",
+      "meaningEn": "To join or unite so as to increase the number, augment the quantity, or enlarge the magnitude, or so as to form into one aggregate.",
+      "meaningZh": "增加；添加；附带说明",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "add",
+        "past": "added",
+        "pp": "added",
+        "ing": "adding",
+        "s3": "adds"
+      }
+    },
+    {
+      "text": "administration",
+      "pos": "noun",
+      "meaningEn": "The act of administering; government of public affairs; the service rendered, or duties assumed, in conducting affairs; the conducting of any office or employment; direction.",
+      "meaningZh": "行政；管理；政府机关",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "administration",
+        "plural": "administrations"
+      }
+    },
+    {
+      "text": "age",
+      "pos": "noun",
+      "meaningEn": "The amount of time that some being has been alive, or that some thing has been in existence, as measured from its birth or origin until the present or until some other given reference point.",
+      "meaningZh": "年龄；老年；成年",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "age",
+        "plural": "ages",
+        "pp": "aged",
+        "ing": "ageing",
+        "s3": "ages",
+        "past": "aged"
+      }
+    },
+    {
+      "text": "agency",
+      "pos": "noun",
+      "meaningEn": "The capacity, condition, or state of acting or of exerting power.",
+      "meaningZh": "代理机构；经销商；中介",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "agency",
+        "plural": "agencies"
+      }
+    },
+    {
+      "text": "agree",
+      "pos": "verb",
+      "meaningEn": "To be in harmony about an opinion, statement, or action; to have a consistent idea between two or more people.",
+      "meaningZh": "同意；赞成；应允",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "agree",
+        "pp": "agreed",
+        "past": "agreed",
+        "s3": "agrees",
+        "ing": "agreeing"
+      }
+    },
+    {
+      "text": "air",
+      "pos": "noun",
+      "meaningEn": "The substance constituting Earth's atmosphere: a gaseous mixture of nitrogen, oxygen, and various trace gases.",
+      "meaningZh": "空气；旋律；态度",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "air",
+        "pp": "aired",
+        "plural": "airs",
+        "ing": "airing",
+        "past": "aired",
+        "s3": "airs"
+      }
+    },
+    {
+      "text": "allow",
+      "pos": "verb",
+      "meaningEn": "To let one have as a suitable share of something.",
+      "meaningZh": "允许；同意给予；承认",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "allow",
+        "pp": "allowed",
+        "ing": "allowing",
+        "s3": "allows",
+        "past": "allowed"
+      }
+    },
+    {
+      "text": "american",
+      "pos": "noun",
+      "meaningEn": "A citizen or national of the United States of America.",
+      "meaningZh": "美国人；美国的；美洲的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "american",
+        "plural": "americans"
+      }
+    },
+    {
+      "text": "amount",
+      "pos": "noun",
+      "meaningEn": "The total, aggregate or sum of material.",
+      "meaningZh": "总数；总额；总计",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "amount",
+        "plural": "amounts",
+        "past": "amounted",
+        "s3": "amounts",
+        "ing": "amounting",
+        "pp": "amounted"
+      }
+    }
+  ],
+  "generator": {
+    "version": "1.0.0",
+    "builtAt": "2026-12-03T13:25:04.455493Z",
+    "lexicons": {
+      "kaikki": "kaikki_en_mini.jsonl",
+      "ecdict": "ecdict.csv"
+    },
+    "mt": "opus-mt-en-zh (CTranslate2, offline)"
+  }
+}
