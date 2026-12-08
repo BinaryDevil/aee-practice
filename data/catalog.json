@@ -1,6 +1,12 @@
 {
-  "generatedAt": "2026-12-08T00:34:16.881971Z",
+  "generatedAt": "2026-12-08T22:25:57.417175Z",
   "episodes": [
+    {
+      "number": 2735,
+      "title": "Twist, Tear, Peel, or Pop?",
+      "pubDate": "2026-12-08T06:00:00",
+      "durationSec": 1396
+    },
     {
       "number": 2734,
       "title": "Are You Ending Conversations On a Good Note?",
@@ -354,12 +360,6 @@
       "title": "Yours or Mine? Using Possessive Words to Talk About Homes",
       "pubDate": "2026-08-26T05:00:00",
       "durationSec": 1368
-    },
-    {
-      "number": 2675,
-      "title": "Smoked, Crushed, or Swept? How to Talk About Clear Victories",
-      "pubDate": "2026-08-25T05:00:00",
-      "durationSec": 1159
     }
   ]
 }

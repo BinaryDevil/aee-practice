@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 1,
+  "number": 2735,
+  "guid": "a48059d4-e2e5-11f1-98aa-575bc8c0b1d8",
+  "title": "Twist, Tear, Peel, or Pop?",
+  "subtitle": "Learn these super specific English verbs",
+  "pubDate": "2026-12-08T06:00:00",
+  "durationSec": 1396,
+  "audioUrl": "https://traffic.megaphone.fm/ALLE9954716332.mp3",
+  "episodeUrl": "https://www.allearsenglish.com/fluencyscore",
+  "blogUrl": null,
+  "transcriptSource": "whisper:small.en",
+  "items": [
+    {
+      "id": "peel-off",
+      "text": "peel off",
+      "display": "peel off",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 24,
+      "pos": "verb",
+      "ipa": null,
+      "tags": [
+        "transitive"
+      ],
+      "meaningEn": "To remove.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "移走。",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 300.0,
+          "end": 305.18,
+          "sentence": "type of packaging, for example, twist it open, peel it off, tear it open, pull the tab,",
+          "sentenceZh": "包装类型,例如, 扭曲它打开, 撕开它,撕开它, 拉住标签,",
+          "sentenceZhSource": "mt",
+          "answer": "peel it off",
+          "answerStart": 47,
+          "answerEnd": 58,
+          "answerForm": "other"
+        },
+        {
+          "start": 536.72,
+          "end": 541.46,
+          "sentence": "milk that you have to peel off or like with the tiniest little tab, right?",
+          "sentenceZh": "牛奶,你必须剥掉 或喜欢与微小的小标签,对不对?",
+          "sentenceZhSource": "mt",
+          "answer": "peel off",
+          "answerStart": 22,
+          "answerEnd": 30,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "peel off",
+        "pp": "peeled off",
+        "ing": "peeling off",
+        "past": "peeled off",
+        "plural": "peels off",
+        "s3": "peels off"
+      },
+      "examples": [],
+      "synonyms": [],
+      "concept": false,
+      "rank": 1
+    },
+    {
+      "id": "pop-off",
+      "text": "pop off",
+      "display": "pop off",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 23,
+      "pos": "verb",
+      "ipa": null,
+      "tags": [
+        "informal",
+        "intransitive"
+      ],
+      "meaningEn": "To leave and return in a short time.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "在短时间内离开和返回。",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 928.44,
+          "end": 932.32,
+          "sentence": "So now we have pop open or pop off.",
+          "sentenceZh": "所以,现在我们有 流行开放或流行关闭。",
+          "sentenceZhSource": "mt",
+          "answer": "pop off",
+          "answerStart": 27,
+          "answerEnd": 34,
+          "answerForm": "base"
+        },
+        {
+          "start": 946.34,
+          "end": 950.2,
+          "sentence": "Yes, we'll pop the lid off, like remove a lid by just popping it off quickly.",
+          "sentenceZh": "是的,我们会把盖子盖掉的, 就像把盖子擦掉一样, 很快地把它弄掉。",
+          "sentenceZhSource": "mt",
+          "answer": "pop the lid off",
+          "answerStart": 11,
+          "answerEnd": 26,
+          "answerForm": "other"
+        }
+      ],
+      "inflections": {
+        "base": "pop off",
+        "past": "popped off",
+        "ing": "popping off",
+        "plural": "pops off",
+        "s3": "pops off",
+        "pp": "popped off"
+      },
+      "examples": [
+        "I'm just popping off to the shops to pick up some bread."
+      ],
+      "synonyms": [],
+      "concept": false,
+      "rank": 2
+    }
+  ],
+  "distractors": [
+    {
+      "text": "peel away",
+      "pos": "verb",
+      "meaningEn": "To separate off from the main body; to move off to one side.",
+      "meaningZh": "与主体分离,移到一边。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "peel away",
+        "pp": "peeled away",
+        "ing": "peeling away",
+        "past": "peeled away",
+        "plural": "peels away",
+        "s3": "peels away"
+      }
+    },
+    {
+      "text": "peel back the onion",
+      "pos": "verb",
+      "meaningEn": "To investigate a matter more deeply, usually step by step, each step leading to a new discovery.",
+      "meaningZh": "更深入地,通常是一步一步地调查一个事件, 每一个步骤都会导致新的发现。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "peel back the onion",
+        "pp": "peeled back the onion",
+        "ing": "peeling back the onion",
+        "past": "peeled back the onion",
+        "plural": "peels back the onion",
+        "s3": "peels back the onion"
+      }
+    },
+    {
+      "text": "peel out",
+      "pos": "verb",
+      "meaningEn": "To start abruptly from a standing stop, accelerating rapidly, especially so as to produce skid marks.",
+      "meaningZh": "突然从一个站立站开始,迅速加速,特别是为了产生滑落的标记。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "peel out",
+        "pp": "peeled out",
+        "ing": "peeling out",
+        "past": "peeled out",
+        "plural": "peels out",
+        "s3": "peels out"
+      }
+    },
+    {
+      "text": "peel rubber",
+      "pos": "verb",
+      "meaningEn": "To accelerate so rapidly from standstill that it leaves a mark of burnt rubber on the road from the tire.",
+      "meaningZh": "从停顿状态加速到轮胎后在路上留下一个被烧焦的橡胶标记。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "peel rubber",
+        "pp": "peeled rubber",
+        "ing": "peeling rubber",
+        "past": "peeled rubber",
+        "plural": "peels rubber",
+        "s3": "peels rubber"
+      }
+    },
+    {
+      "text": "abandon",
+      "pos": "verb",
+      "meaningEn": "To give up or relinquish control of, to surrender or to give oneself over, or to yield to one's emotions.",
+      "meaningZh": "放弃；抛弃；遗弃",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "abandon",
+        "pp": "abandoned",
+        "past": "abandoned",
+        "ing": "abandoning",
+        "s3": "abandons"
+      }
+    },
+    {
+      "text": "accommodate",
+      "pos": "verb",
+      "meaningEn": "To render fit, suitable, or correspondent; to adapt.",
+      "meaningZh": "使适应；调和；通融",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "accommodate",
+        "pp": "accommodated",
+        "ing": "accommodating",
+        "s3": "accommodates",
+        "past": "accommodated"
+      }
+    },
+    {
+      "text": "accompany",
+      "pos": "verb",
+      "meaningEn": "To go with or attend as a companion or associate; to keep company with; to go along with.",
+      "meaningZh": "陪伴；伴随；补充",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "accompany",
+        "pp": "accompanied",
+        "past": "accompanied",
+        "ing": "accompanying",
+        "s3": "accompanies"
+      }
+    },
+    {
+      "text": "accomplish",
+      "pos": "verb",
+      "meaningEn": "To finish successfully.",
+      "meaningZh": "完成；达到；实现",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "accomplish",
+        "pp": "accomplished",
+        "past": "accomplished",
+        "ing": "accomplishing",
+        "s3": "accomplishes"
+      }
+    },
+    {
+      "text": "adapt",
+      "pos": "verb",
+      "meaningEn": "To make suitable; to make to correspond; to fit or suit.",
+      "meaningZh": "使适应；改编；适应",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "adapt",
+        "pp": "adapted",
+        "ing": "adapting",
+        "past": "adapted",
+        "s3": "adapts"
+      }
+    },
+    {
+      "text": "adjust",
+      "pos": "verb",
+      "meaningEn": "To modify.",
+      "meaningZh": "调整；使适应于；校准",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "adjust",
+        "pp": "adjusted",
+        "ing": "adjusting",
+        "past": "adjusted",
+        "s3": "adjusts"
+      }
+    },
+    {
+      "text": "administer",
+      "pos": "verb",
+      "meaningEn": "To apportion out, distribute.",
+      "meaningZh": "管理；料理；执行",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "administer",
+        "pp": "administered",
+        "ing": "administering",
+        "s3": "administers",
+        "past": "administered"
+      }
+    },
+    {
+      "text": "advance",
+      "pos": "verb",
+      "meaningEn": "To help the progress of; to further.",
+      "meaningZh": "前进；进展；行过的路程",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "advance",
+        "plural": "advances",
+        "pp": "advanced",
+        "past": "advanced",
+        "ing": "advancing",
+        "s3": "advances"
+      }
+    },
+    {
+      "text": "advise",
+      "pos": "verb",
+      "meaningEn": "To give advice to; to offer an opinion to, as worthy or expedient to be followed.",
+      "meaningZh": "劝告；给...出主意；通知",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "advise",
+        "pp": "advised",
+        "past": "advised",
+        "ing": "advising",
+        "s3": "advises"
+      }
+    },
+    {
+      "text": "airplane",
+      "pos": "verb",
+      "meaningEn": "To fly in an aeroplane.",
+      "meaningZh": "飞机",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "airplane",
+        "plural": "airplanes"
+      }
+    },
+    {
+      "text": "ally",
+      "pos": "verb",
+      "meaningEn": "To unite or form a connection between, as between families by marriage, or between states by confederacy, league, or treaty.",
+      "meaningZh": "同盟者；同盟国；助手",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "ally",
+        "plural": "allies",
+        "pp": "allied",
+        "past": "allied",
+        "ing": "allying",
+        "s3": "allies"
+      }
+    },
+    {
+      "text": "alter",
+      "pos": "verb",
+      "meaningEn": "To change the form or structure of.",
+      "meaningZh": "改变",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "alter",
+        "pp": "altered",
+        "ing": "altering",
+        "s3": "alters",
+        "past": "altered"
+      }
+    },
+    {
+      "text": "analyze",
+      "pos": "verb",
+      "meaningEn": "To subject to analysis.",
+      "meaningZh": "分析；细察；分解",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "analyze",
+        "pp": "analyzed",
+        "ing": "analyzing",
+        "past": "analyzed",
+        "s3": "analyzes"
+      }
+    },
+    {
+      "text": "apologize",
+      "pos": "verb",
+      "meaningEn": "To make an apology or excuse; to acknowledge some fault or offense, with expression of regret for it, by way of amends",
+      "meaningZh": "道歉；辩解",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "apologize",
+        "past": "apologized",
+        "ing": "apologizing",
+        "s3": "apologizes",
+        "pp": "apologized"
+      }
+    },
+    {
+      "text": "approve",
+      "pos": "verb",
+      "meaningEn": "To officially sanction; to ratify; to confirm; to set as satisfactory.",
+      "meaningZh": "赞同；核准；为...提供证据",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "approve",
+        "pp": "approved",
+        "past": "approved",
+        "ing": "approving",
+        "s3": "approves"
+      }
+    },
+    {
+      "text": "arise",
+      "pos": "verb",
+      "meaningEn": "To come up from a lower to a higher position.",
+      "meaningZh": "站立；出现；起来",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "arise",
+        "ing": "arising",
+        "s3": "arises",
+        "past": "arose",
+        "pp": "arisen"
+      }
+    },
+    {
+      "text": "arrange",
+      "pos": "verb",
+      "meaningEn": "To set up; to organize; to put into an orderly sequence or arrangement.",
+      "meaningZh": "安排；排列；达成协议",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "arrange",
+        "pp": "arranged",
+        "ing": "arranging",
+        "past": "arranged",
+        "s3": "arranges"
+      }
+    },
+    {
+      "text": "assign",
+      "pos": "verb",
+      "meaningEn": "To designate or set apart for some purpose.",
+      "meaningZh": "分配；指派；赋值",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "assign",
+        "pp": "assigned",
+        "ing": "assigning",
+        "s3": "assigns",
+        "past": "assigned"
+      }
+    },
+    {
+      "text": "assist",
+      "pos": "verb",
+      "meaningEn": "To help.",
+      "meaningZh": "帮助；协助；帮助",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "assist",
+        "pp": "assisted",
+        "ing": "assisting",
+        "past": "assisted",
+        "s3": "assists"
+      }
+    },
+    {
+      "text": "assure",
+      "pos": "verb",
+      "meaningEn": "To make sure and secure; ensure.",
+      "meaningZh": "保证；使确信；弄清楚",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "assure",
+        "past": "assured",
+        "pp": "assured",
+        "s3": "assures",
+        "ing": "assuring"
+      }
+    },
+    {
+      "text": "attach",
+      "pos": "verb",
+      "meaningEn": "To fasten, to join to.",
+      "meaningZh": "附上；使依附；使附属",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "attach",
+        "pp": "attached",
+        "ing": "attaching",
+        "s3": "attaches",
+        "past": "attached"
+      }
+    },
+    {
+      "text": "await",
+      "pos": "verb",
+      "meaningEn": "To expect.",
+      "meaningZh": "等候；等待着",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "await",
+        "ing": "awaiting",
+        "s3": "awaits",
+        "past": "awaited",
+        "pp": "awaited"
+      }
+    },
+    {
+      "text": "bake",
+      "pos": "verb",
+      "meaningEn": "To cook in an oven.",
+      "meaningZh": "烘焙；烤；烤面包",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "bake",
+        "ing": "baking",
+        "pp": "baked",
+        "past": "baked",
+        "s3": "bakes"
+      }
+    },
+    {
+      "text": "behave",
+      "pos": "verb",
+      "meaningEn": "To conduct well, or in a given way; to conform.",
+      "meaningZh": "举止端正；行为规矩；检点(自己的)行为",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "behave",
+        "ing": "behaving",
+        "past": "behaved",
+        "pp": "behaved",
+        "s3": "behaves"
+      }
+    },
+    {
+      "text": "bend",
+      "pos": "verb",
+      "meaningEn": "To cause to change its shape into a curve, by physical force, chemical action, or any other means.",
+      "meaningZh": "变弯曲；屈服；使弯曲",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "bend",
+        "past": "bent",
+        "ing": "bending",
+        "pp": "bent",
+        "plural": "bends",
+        "s3": "bends"
+      }
+    },
+    {
+      "text": "bike",
+      "pos": "verb",
+      "meaningEn": "To ride a bike.",
+      "meaningZh": "自行车；脚踏车",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "bike",
+        "plural": "bikes",
+        "ing": "biking",
+        "past": "biked",
+        "s3": "bikes",
+        "pp": "biked"
+      }
+    }
+  ],
+  "generator": {
+    "version": "1.0.0",
+    "builtAt": "2026-12-08T22:25:50.816234Z",
+    "lexicons": {
+      "kaikki": "kaikki_en_mini.jsonl",
+      "ecdict": "ecdict.csv"
+    },
+    "mt": "opus-mt-en-zh (CTranslate2, offline)"
+  }
+}
