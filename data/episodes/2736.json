@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 1,
+  "number": 2736,
+  "guid": "c6ee7ec4-e2e5-11f1-8c5b-4b700f8bde84",
+  "title": "Are You Diving Into English or Just Scratching the Surface?",
+  "subtitle": "Find out the difference and reflect on your approach",
+  "pubDate": "2026-12-09T06:00:00",
+  "durationSec": 1269,
+  "audioUrl": "https://traffic.megaphone.fm/ALLE2400954359.mp3",
+  "episodeUrl": "https://www.allearsenglish.com/fluencyscore",
+  "blogUrl": null,
+  "transcriptSource": "whisper:small.en",
+  "items": [
+    {
+      "id": "scratch-the-surface",
+      "text": "scratch the surface",
+      "display": "scratch the surface",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 23,
+      "pos": "verb",
+      "ipa": null,
+      "tags": [
+        "idiomatic"
+      ],
+      "meaningEn": "To barely begin; to see or do only a fraction of what is possible.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "勉强开始;看到或只做可能做到的一小部分。",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": "触及皮毛；作肤浅的探讨",
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 831.22,
+          "end": 832.98,
+          "sentence": "And then we have scratch the surface,",
+          "sentenceZh": "然后我们划破了表面",
+          "sentenceZhSource": "mt",
+          "answer": "scratch the surface",
+          "answerStart": 17,
+          "answerEnd": 36,
+          "answerForm": "base"
+        },
+        {
+          "start": 841.02,
+          "end": 842.96,
+          "sentence": "If you just scratch the surface of a book,",
+          "sentenceZh": "如果你只是刮 书的表面,",
+          "sentenceZhSource": "mt",
+          "answer": "scratch the surface",
+          "answerStart": 12,
+          "answerEnd": 31,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "scratch the surface",
+        "ing": "scratching the surface",
+        "past": "scratched the surface",
+        "plural": "scratches the surface",
+        "pp": "scratched the surface",
+        "s3": "scratches the surface"
+      },
+      "examples": [
+        "This beginners' course only scratches the surface of the subject."
+      ],
+      "synonyms": [],
+      "concept": false,
+      "rank": 1
+    },
+    {
+      "id": "find-out",
+      "text": "find out",
+      "display": "find out",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 20,
+      "pos": "verb",
+      "ipa": null,
+      "tags": [
+        "idiomatic",
+        "transitive"
+      ],
+      "meaningEn": "To discover, as by asking or investigating.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "找出；查明",
+      "meaningZhSource": "kaikki",
+      "meaningZhAlt": "找出；发现；想出",
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 133.94,
+          "end": 136.38,
+          "sentence": "I found out that Duolingo teaches chess.",
+          "sentenceZh": "我发现Duolingo教象棋",
+          "sentenceZhSource": "mt",
+          "answer": "found out",
+          "answerStart": 2,
+          "answerEnd": 11,
+          "answerForm": "pp"
+        },
+        {
+          "start": 1003.54,
+          "end": 1006.18,
+          "sentence": "really find out if she was going to stay interested until",
+          "sentenceZh": "真正找出她是否 将保持感兴趣的直到",
+          "sentenceZhSource": "mt",
+          "answer": "find out",
+          "answerStart": 7,
+          "answerEnd": 15,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "find out",
+        "pp": "found out",
+        "past": "found out",
+        "ing": "finding out",
+        "s3": "finds out",
+        "plural": "finds out"
+      },
+      "examples": [
+        "I don't know who the twenty-first president of the United States was, but it should be very easy to find out.",
+        "\"Why shouldn't somethin' new and wonderful lie in such a country? And why shouldn't we be the men to find it out?\""
+      ],
+      "synonyms": [
+        "get at"
+      ],
+      "concept": false,
+      "rank": 2
+    },
+    {
+      "id": "deep-dive",
+      "text": "deep dive",
+      "display": "deep dive",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 15,
+      "pos": "noun",
+      "ipa": "di:p daiv",
+      "tags": [],
+      "meaningEn": "An act of deep diving.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "深度潜水的行为。",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": "深水跳水",
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 59.05,
+          "end": 65.03,
+          "sentence": "Today, take a deep dive into water expressions to use about starting something new.",
+          "sentenceZh": "今天,深潜到水的表达方式中 来利用新的开始。",
+          "sentenceZhSource": "mt",
+          "answer": "deep dive",
+          "answerStart": 14,
+          "answerEnd": 23,
+          "answerForm": "base"
+        },
+        {
+          "start": 765.72,
+          "end": 771.12,
+          "sentence": "Okay, so next one is to take a deep dive into something",
+          "sentenceZh": "好,下一个是深入潜入某件事",
+          "sentenceZhSource": "mt",
+          "answer": "deep dive",
+          "answerStart": 31,
+          "answerEnd": 40,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "deep dive",
+        "plural": "deeps dive"
+      },
+      "examples": [],
+      "synonyms": [],
+      "concept": false,
+      "rank": 3
+    },
+    {
+      "id": "test-the-waters",
+      "text": "test the waters",
+      "display": "test the waters",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 13,
+      "pos": "verb",
+      "ipa": null,
+      "tags": [
+        "idiomatic"
+      ],
+      "meaningEn": "To explore or probe, as before making a commitment.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "探索或探究,就像在作出承诺之前一样。",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 494.34,
+          "end": 495.44,
+          "sentence": "Oh, let me let me test the waters.",
+          "sentenceZh": "让我来测试一下水面",
+          "sentenceZhSource": "mt",
+          "answer": "test the waters",
+          "answerStart": 18,
+          "answerEnd": 33,
+          "answerForm": "base"
+        },
+        {
+          "start": 504.3,
+          "end": 506.26,
+          "sentence": "just go to one class and test the waters first.",
+          "sentenceZh": "只要去一个等级,先测试水。",
+          "sentenceZhSource": "mt",
+          "answer": "test the waters",
+          "answerStart": 25,
+          "answerEnd": 40,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "test the waters",
+        "plural": "tests the waters",
+        "pp": "tested the waters",
+        "ing": "testing the waters",
+        "past": "tested the waters",
+        "s3": "tests the waters"
+      },
+      "examples": [
+        "Taking classes in a subject is a good way to test the waters and explore a potential career."
+      ],
+      "synonyms": [
+        "dip one's toe in the water",
+        "put one's toe in the water",
+        "put out feelers"
+      ],
+      "concept": false,
+      "rank": 4
+    }
+  ],
+  "distractors": [
+    {
+      "text": "deep six",
+      "pos": "verb",
+      "meaningEn": "To discard, get rid of, or cancel; to completely put an end to something.",
+      "meaningZh": "丢弃、除掉或取消;彻底结束某事。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "deep six",
+        "plural": "deeps six"
+      }
+    },
+    {
+      "text": "deep copy",
+      "pos": "noun",
+      "meaningEn": "A copy of a data structure duplicating not only the structure itself, but all structures to which it is linked.",
+      "meaningZh": "数据结构复制件不仅重复结构本身,而且重复与结构相联系的所有结构。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "deep copy",
+        "plural": "deeps copy"
+      }
+    },
+    {
+      "text": "deep cut",
+      "pos": "noun",
+      "meaningEn": "An obscure song by a well known musician.",
+      "meaningZh": "著名音乐家唱的曲子很模糊",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "deep cut",
+        "plural": "deeps cut"
+      }
+    },
+    {
+      "text": "deep water",
+      "pos": "noun",
+      "meaningEn": "Waters suitable for deep-draft ships, especially ocean-going.",
+      "meaningZh": "适合深拖船的水,特别是洋流水。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "deep water",
+        "plural": "deeps water"
+      }
+    },
+    {
+      "text": "deep clean",
+      "pos": "noun",
+      "meaningEn": "Any thorough cleansing, especially one conducted in order to disinfect a place that has or may have been contaminated with a disease vector such as a virus, bacteria, etc.",
+      "meaningZh": "任何彻底清洗,特别是为了给已经或可能受到病毒、细菌等疾病媒介污染的地方消毒而进行的清洗。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "deep clean",
+        "plural": "deeps clean"
+      }
+    },
+    {
+      "text": "deep end",
+      "pos": "noun",
+      "meaningEn": "The part of a swimming pool with relatively deep water.",
+      "meaningZh": "游泳池的一部分 有相对深的水。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "deep end",
+        "plural": "deeps end"
+      }
+    },
+    {
+      "text": "deep freeze",
+      "pos": "noun",
+      "meaningEn": "A chest freezer.",
+      "meaningZh": "胸部冷冻器",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "deep freeze",
+        "plural": "deeps freeze"
+      }
+    },
+    {
+      "text": "deep link",
+      "pos": "noun",
+      "meaningEn": "A type of hyperlink directly pointing to content on a website, rather than its home page.",
+      "meaningZh": "一种直接指向网站而不是其主页内容的超链接类型。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "deep link",
+        "plural": "deeps link"
+      }
+    },
+    {
+      "text": "deep pocket",
+      "pos": "noun",
+      "meaningEn": "A person or an organization that has an ample supply of money.",
+      "meaningZh": "资金充足的人或组织。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "deep pocket",
+        "plural": "deeps pocket"
+      }
+    },
+    {
+      "text": "dive bomber",
+      "pos": "noun",
+      "meaningEn": "A bomber aircraft that dives directly at its target in order to drop a bomb with greater accuracy.",
+      "meaningZh": "一架轰炸机直接俯冲目标,以便更准确地投下一枚炸弹。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "dive bomber",
+        "past": "dived bomber",
+        "ing": "diving bomber",
+        "s3": "dives bomber",
+        "plural": "dives bomber",
+        "pp": "dived bomber"
+      }
+    },
+    {
+      "text": "dive in",
+      "pos": "verb",
+      "meaningEn": "To start a new endeavor enthusiastically and wholeheartedly.",
+      "meaningZh": "热情和全心全意地开始新的努力。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "dive in",
+        "past": "dived in",
+        "ing": "diving in",
+        "s3": "dives in",
+        "plural": "dives in",
+        "pp": "dived in"
+      }
+    },
+    {
+      "text": "find another gear",
+      "pos": "verb",
+      "meaningEn": "To suddenly achieve an extra burst of athletic performance, especially after a sustained period of competitive exertion.",
+      "meaningZh": "特别是经过持续的竞争努力之后,突然出现了额外的体育表演。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "find another gear",
+        "pp": "found another gear",
+        "past": "found another gear",
+        "ing": "finding another gear",
+        "s3": "finds another gear",
+        "plural": "finds another gear"
+      }
+    },
+    {
+      "text": "find in",
+      "pos": "verb",
+      "meaningEn": "To supply with.",
+      "meaningZh": "供应。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "find in",
+        "pp": "found in",
+        "past": "found in",
+        "ing": "finding in",
+        "s3": "finds in",
+        "plural": "finds in"
+      }
+    },
+    {
+      "text": "find one's place",
+      "pos": "verb",
+      "meaningEn": "To discover one's vocation, purpose, and/or sense of belonging to or passion for something.",
+      "meaningZh": "发现一个人的职业、目的和/或归属感或对某事的激情。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "find one's place",
+        "pp": "found one's place",
+        "past": "found one's place",
+        "ing": "finding one's place",
+        "s3": "finds one's place",
+        "plural": "finds one's place"
+      }
+    },
+    {
+      "text": "find a friendly bush",
+      "pos": "verb",
+      "meaningEn": "To urinate or defecate or to seek relative privacy for that purpose; to relieve oneself, particularly outdoors.",
+      "meaningZh": "为此目的小便或排便或寻求相对隐私;自解,特别是在户外。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "find a friendly bush",
+        "pp": "found a friendly bush",
+        "past": "found a friendly bush",
+        "ing": "finding a friendly bush",
+        "s3": "finds a friendly bush",
+        "plural": "finds a friendly bush"
+      }
+    },
+    {
+      "text": "find fault",
+      "pos": "verb",
+      "meaningEn": "To criticize something excessively.",
+      "meaningZh": "批评过度的东西。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "find fault",
+        "pp": "found fault",
+        "past": "found fault",
+        "ing": "finding fault",
+        "s3": "finds fault",
+        "plural": "finds fault"
+      }
+    },
+    {
+      "text": "find favour",
+      "pos": "verb",
+      "meaningEn": "To be met with approval.",
+      "meaningZh": "须经核准。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "find favour",
+        "pp": "found favour",
+        "past": "found favour",
+        "ing": "finding favour",
+        "s3": "finds favour",
+        "plural": "finds favour"
+      }
+    },
+    {
+      "text": "find god",
+      "pos": "verb",
+      "meaningEn": "To develop a faith in God or divine beings in general; to join a religious group and become a believer.",
+      "meaningZh": "培养对上帝或一般神灵的信仰;加入宗教团体并成为信徒。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "find god",
+        "pp": "found god",
+        "past": "found god",
+        "ing": "finding god",
+        "s3": "finds god",
+        "plural": "finds god"
+      }
+    },
+    {
+      "text": "find one's tongue",
+      "pos": "verb",
+      "meaningEn": "To speak after being unable to do so or after remaining silent; to find something to say.",
+      "meaningZh": "在无法发言或保持沉默之后发言;找到话语。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "find one's tongue",
+        "pp": "found one's tongue",
+        "past": "found one's tongue",
+        "ing": "finding one's tongue",
+        "s3": "finds one's tongue",
+        "plural": "finds one's tongue"
+      }
+    },
+    {
+      "text": "find one's voice",
+      "pos": "verb",
+      "meaningEn": "To become willing or able to talk or otherwise express one's opinions.",
+      "meaningZh": "愿意或能够谈论或以其他方式表达自己的意见。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "find one's voice",
+        "pp": "found one's voice",
+        "past": "found one's voice",
+        "ing": "finding one's voice",
+        "s3": "finds one's voice",
+        "plural": "finds one's voice"
+      }
+    },
+    {
+      "text": "scratch out",
+      "pos": "verb",
+      "meaningEn": "To remove something by scratching.",
+      "meaningZh": "通过抓抓清除东西。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "scratch out",
+        "ing": "scratching out",
+        "past": "scratched out",
+        "plural": "scratches out",
+        "pp": "scratched out",
+        "s3": "scratches out"
+      }
+    },
+    {
+      "text": "scratch race",
+      "pos": "noun",
+      "meaningEn": "Any race where the winner is the first to cross the finish line.",
+      "meaningZh": "赢家第一个越过终点线的比赛",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "scratch race",
+        "ing": "scratching race",
+        "past": "scratched race",
+        "plural": "scratches race",
+        "pp": "scratched race",
+        "s3": "scratches race"
+      }
+    },
+    {
+      "text": "scratch an itch",
+      "pos": "verb",
+      "meaningEn": "To satisfy a need or desire.",
+      "meaningZh": "满足需要或愿望。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "scratch an itch",
+        "ing": "scratching an itch",
+        "past": "scratched an itch",
+        "plural": "scratches an itch",
+        "pp": "scratched an itch",
+        "s3": "scratches an itch"
+      }
+    },
+    {
+      "text": "scratch one's own itch",
+      "pos": "verb",
+      "meaningEn": "To do something out of motivation to solve a personal problem; to take matters into one's own hands.",
+      "meaningZh": "为了解决个人问题,出于某种动机采取行动;将事情掌握在自己手中。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "scratch one's own itch",
+        "ing": "scratching one's own itch",
+        "past": "scratched one's own itch",
+        "plural": "scratches one's own itch",
+        "pp": "scratched one's own itch",
+        "s3": "scratches one's own itch"
+      }
+    },
+    {
+      "text": "scratch sheet",
+      "pos": "noun",
+      "meaningEn": "A publication that lists the horses withdrawn from a day's horse races, along with the betting odds and statistics for the horses that are running.",
+      "meaningZh": "一份出版物列出了从一天的赛马比赛中撤出的马匹,以及赌注的几率和赛马的统计。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "scratch sheet",
+        "ing": "scratching sheet",
+        "past": "scratched sheet",
+        "plural": "scratches sheet",
+        "pp": "scratched sheet",
+        "s3": "scratches sheet"
+      }
+    },
+    {
+      "text": "scratch a living",
+      "pos": "verb",
+      "meaningEn": "To earn barely enough money to live.",
+      "meaningZh": "勉强挣到足够的钱生活。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "scratch a living",
+        "ing": "scratching a living",
+        "past": "scratched a living",
+        "plural": "scratches a living",
+        "pp": "scratched a living",
+        "s3": "scratches a living"
+      }
+    },
+    {
+      "text": "scratch below the surface",
+      "pos": "verb",
+      "meaningEn": "To look or see beyond what is obvious.",
+      "meaningZh": "观察或观察超越显而易见的事物。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "scratch below the surface",
+        "ing": "scratching below the surface",
+        "past": "scratched below the surface",
+        "plural": "scratches below the surface",
+        "pp": "scratched below the surface",
+        "s3": "scratches below the surface"
+      }
+    },
+    {
+      "text": "scratch by",
+      "pos": "verb",
+      "meaningEn": "To get by; to make ends meet.",
+      "meaningZh": "渡过难关 维持生计",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "scratch by",
+        "ing": "scratching by",
+        "past": "scratched by",
+        "plural": "scratches by",
+        "pp": "scratched by",
+        "s3": "scratches by"
+      }
+    },
+    {
+      "text": "scratch card",
+      "pos": "noun",
+      "meaningEn": "A lottery ticket containing sections covered with an opaque waxy film which may be removed by scratching to reveal symbols that show whether or not a prize has been won.",
+      "meaningZh": "一张彩票,上面有不透明的蜡胶片,通过刮刮可去除,以显示是否获得奖项的符号。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "scratch card",
+        "ing": "scratching card",
+        "past": "scratched card",
+        "plural": "scratches card",
+        "pp": "scratched card",
+        "s3": "scratches card"
+      }
+    },
+    {
+      "text": "scratch hit",
+      "pos": "noun",
+      "meaningEn": "A weakly hit ground ball that eludes the infielders and leads to a base hit.",
+      "meaningZh": "一个打得弱的地面球 躲过了野外人 导致一个基地打击。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "scratch hit",
+        "ing": "scratching hit",
+        "past": "scratched hit",
+        "plural": "scratches hit",
+        "pp": "scratched hit",
+        "s3": "scratches hit"
+      }
+    }
+  ],
+  "generator": {
+    "version": "1.0.0",
+    "builtAt": "2026-12-10T01:33:24.737498Z",
+    "lexicons": {
+      "kaikki": "kaikki_en_mini.jsonl",
+      "ecdict": "ecdict.csv"
+    },
+    "mt": "opus-mt-en-zh (CTranslate2, offline)"
+  }
+}
