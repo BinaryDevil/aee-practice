@@ -1,6 +1,12 @@
 {
-  "generatedAt": "2026-12-10T01:33:29.443107Z",
+  "generatedAt": "2026-12-11T04:27:56.999283Z",
   "episodes": [
+    {
+      "number": 2737,
+      "title": "Making Friends in English Part 2: How to Move From Small Talk to Friendship",
+      "pubDate": "2026-12-10T06:00:00",
+      "durationSec": 1276
+    },
     {
       "number": 2736,
       "title": "Are You Diving Into English or Just Scratching the Surface?",
@@ -354,12 +360,6 @@
       "title": "Why and How to Connect Over Sleep in English",
       "pubDate": "2026-08-31T05:00:00",
       "durationSec": 1230
-    },
-    {
-      "number": 2677,
-      "title": "Conversation Coaching Part 2: Keep the Conversation Going",
-      "pubDate": "2026-08-27T05:00:00",
-      "durationSec": 1392
     }
   ]
 }

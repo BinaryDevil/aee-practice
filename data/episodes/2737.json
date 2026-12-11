@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "number": 2737,
+  "guid": "e7360a58-e2e5-11f1-bea6-5f3183e24c04",
+  "title": "Making Friends in English Part 2: How to Move From Small Talk to Friendship",
+  "subtitle": "Learn how to do this to have better relationships",
+  "pubDate": "2026-12-10T06:00:00",
+  "durationSec": 1276,
+  "audioUrl": "https://traffic.megaphone.fm/ALLE4650942868.mp3",
+  "episodeUrl": "https://www.allearsenglish.com/fluencyscore",
+  "blogUrl": null,
+  "transcriptSource": "whisper:small.en",
+  "items": [
+    {
+      "id": "talk-to",
+      "text": "talk to",
+      "display": "talk to",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 20,
+      "pos": "verb",
+      "ipa": "tɔ:k tu:",
+      "tags": [
+        "idiomatic"
+      ],
+      "meaningEn": "To show the beginnings of a romantic interest in; to flirt with over a period of time in hopes of developing a romantic relationship.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "展示浪漫兴趣的开始; 与一段时期的情调,希望发展浪漫关系。",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 174.93,
+          "end": 181.05,
+          "sentence": "in American culture and phrases you can use to move from small talk to friendship.",
+          "sentenceZh": "在美国文化中 你可以用一些词句 来从小谈转向友谊",
+          "sentenceZhSource": "mt",
+          "answer": "talk to",
+          "answerStart": 63,
+          "answerEnd": 70,
+          "answerForm": "base"
+        },
+        {
+          "start": 1228.48,
+          "end": 1229.06,
+          "sentence": "Talk to you soon.",
+          "sentenceZh": "很快和你谈谈。",
+          "sentenceZhSource": "mt",
+          "answer": "Talk to",
+          "answerStart": 0,
+          "answerEnd": 7,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "talk to",
+        "ing": "talking to",
+        "plural": "talks to",
+        "past": "talked to",
+        "pp": "talked to",
+        "s3": "talks to"
+      },
+      "examples": [
+        "“Do you have a boyfriend?” — “No, but there’s a guy I’m talking to.”"
+      ],
+      "synonyms": [],
+      "concept": false,
+      "rank": 1
+    },
+    {
+      "id": "kind-of-like",
+      "text": "kind of like",
+      "display": "kind of like",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 10,
+      "pos": "adv",
+      "ipa": null,
+      "tags": [
+        "informal"
+      ],
+      "meaningEn": "vaguely similar to",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "类似",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 827.99,
+          "end": 832.49,
+          "sentence": "Kind of like, you know, like, yeah, sure.",
+          "sentenceZh": "喜欢,你知道,喜欢,是的,当然。",
+          "sentenceZhSource": "mt",
+          "answer": "Kind of like",
+          "answerStart": 0,
+          "answerEnd": 12,
+          "answerForm": "base"
+        },
+        {
+          "start": 869.35,
+          "end": 870.73,
+          "sentence": "It depends kind of like, definitely.",
+          "sentenceZh": "这取决于 某种喜欢,肯定的。",
+          "sentenceZhSource": "mt",
+          "answer": "kind of like",
+          "answerStart": 11,
+          "answerEnd": 23,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "kind of like",
+        "plural": "kinds of like"
+      },
+      "examples": [],
+      "synonyms": [],
+      "concept": false,
+      "rank": 2
+    },
+    {
+      "id": "oh-yeah",
+      "text": "oh yeah",
+      "display": "oh yeah",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 9,
+      "pos": "intj",
+      "ipa": "/oʊ jæ/",
+      "tags": [
+        "colloquial"
+      ],
+      "meaningEn": "Used to indicate agreement, often sarcastically.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "用来表示同意,常常讽刺。",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 717.51,
+          "end": 718.77,
+          "sentence": "Oh, yeah, for sure.",
+          "sentenceZh": "哦,是的,当然",
+          "sentenceZhSource": "mt",
+          "answer": "Oh, yeah",
+          "answerStart": 0,
+          "answerEnd": 8,
+          "answerForm": "other"
+        },
+        {
+          "start": 778.61,
+          "end": 779.89,
+          "sentence": "but oh, yeah,",
+          "sentenceZh": "哦,是的,但是,对,",
+          "sentenceZhSource": "mt",
+          "answer": "oh, yeah",
+          "answerStart": 4,
+          "answerEnd": 12,
+          "answerForm": "other"
+        }
+      ],
+      "inflections": {
+        "base": "oh yeah"
+      },
+      "examples": [
+        "Are you going to the party? — Oh, yeah!"
+      ],
+      "synonyms": [
+        "yes",
+        "yeah"
+      ],
+      "concept": false,
+      "rank": 3
+    },
+    {
+      "id": "confusing",
+      "text": "confusing",
+      "display": "confusing",
+      "kind": "word",
+      "origin": "transcript",
+      "score": 7.5,
+      "pos": "adj",
+      "ipa": "/kənˈfjuːzɪŋ/",
+      "tags": [],
+      "meaningEn": "difficult to understand; not clear as lacking order, chaotic, etc.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "令人困惑的；混淆的；混乱的",
+      "meaningZhSource": "ecdict",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 519.26,
+          "end": 523.34,
+          "sentence": "And you know, especially in our culture, we can be confusing because we're friendly",
+          "sentenceZh": "你知道,特别是在我们的文化中, 我们可以混淆,因为我们是友好的",
+          "sentenceZhSource": "mt",
+          "answer": "confusing",
+          "answerStart": 51,
+          "answerEnd": 60,
+          "answerForm": "base"
+        },
+        {
+          "start": 904.37,
+          "end": 905.63,
+          "sentence": "But yeah, it can be confusing.",
+          "sentenceZh": "但是,是的,这可能会令人困惑。",
+          "sentenceZhSource": "mt",
+          "answer": "confusing",
+          "answerStart": 20,
+          "answerEnd": 29,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "confusing",
+        "ing": "confusing"
+      },
+      "examples": [
+        "Several sections in that book are really confusing.",
+        "The Cleveland Clinic’s Sukol thinks the word “healthy” is confusing and should be replaced with the term “nourishing,” as some processed foods have been marketed as “healthy.”"
+      ],
+      "synonyms": [
+        "muddlesome",
+        "mistakable",
+        "misleading",
+        "baffling",
+        "bemusing",
+        "befuddling"
+      ],
+      "concept": false,
+      "rank": 4
+    }
+  ],
+  "distractors": [
+    {
+      "text": "like that",
+      "pos": "adj",
+      "meaningEn": "Gay; homosexual.",
+      "meaningZh": "同性恋;同性恋。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "like that",
+        "past": "liked that",
+        "s3": "likes that",
+        "pp": "liked that",
+        "plural": "likes that",
+        "ing": "liking that"
+      }
+    },
+    {
+      "text": "like no other",
+      "pos": "adj",
+      "meaningEn": "Very special.",
+      "meaningZh": "非常特别",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "like no other",
+        "past": "liked no other",
+        "s3": "likes no other",
+        "pp": "liked no other",
+        "plural": "likes no other",
+        "ing": "liking no other"
+      }
+    },
+    {
+      "text": "talk down",
+      "pos": "verb",
+      "meaningEn": "To negotiate a lower price.",
+      "meaningZh": "低价谈判",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "talk down",
+        "ing": "talking down",
+        "plural": "talks down",
+        "past": "talked down",
+        "pp": "talked down",
+        "s3": "talks down"
+      }
+    },
+    {
+      "text": "talk out",
+      "pos": "verb",
+      "meaningEn": "To resolve by talking about it.",
+      "meaningZh": "通过谈论来下定决心。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "talk out",
+        "ing": "talking out",
+        "plural": "talks out",
+        "past": "talked out",
+        "pp": "talked out",
+        "s3": "talks out"
+      }
+    },
+    {
+      "text": "talk over",
+      "pos": "verb",
+      "meaningEn": "To discuss; to converse about a matter or issue.",
+      "meaningZh": "讨论;讨论一个事项或问题。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "talk over",
+        "ing": "talking over",
+        "plural": "talks over",
+        "past": "talked over",
+        "pp": "talked over",
+        "s3": "talks over"
+      }
+    },
+    {
+      "text": "talk up",
+      "pos": "verb",
+      "meaningEn": "To talk about to make it seem as good as possible or to draw positive attention to it.",
+      "meaningZh": "谈论如何尽可能地使它看起来好,或吸引人们对它的积极关注。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "talk up",
+        "ing": "talking up",
+        "plural": "talks up",
+        "past": "talked up",
+        "pp": "talked up",
+        "s3": "talks up"
+      }
+    },
+    {
+      "text": "talk at",
+      "pos": "verb",
+      "meaningEn": "To speak with without truly listening to their response or interacting meaningfully.",
+      "meaningZh": "在不真正听取他们的反应或进行有意义的互动的情况下发言。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "talk at",
+        "ing": "talking at",
+        "plural": "talks at",
+        "past": "talked at",
+        "pp": "talked at",
+        "s3": "talks at"
+      }
+    },
+    {
+      "text": "talk back",
+      "pos": "verb",
+      "meaningEn": "To reply impertinently or rudely; to answer in a cheeky or rude manner.",
+      "meaningZh": "粗鲁或粗鲁地回答; 粗鲁或粗鲁地回答。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "talk back",
+        "ing": "talking back",
+        "plural": "talks back",
+        "past": "talked back",
+        "pp": "talked back",
+        "s3": "talks back"
+      }
+    },
+    {
+      "text": "talk cock",
+      "pos": "verb",
+      "meaningEn": "To talk nonsense.",
+      "meaningZh": "胡说八道",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "talk cock",
+        "ing": "talking cock",
+        "plural": "talks cock",
+        "past": "talked cock",
+        "pp": "talked cock",
+        "s3": "talks cock"
+      }
+    },
+    {
+      "text": "talk like a book",
+      "pos": "verb",
+      "meaningEn": "To talk pedantically, or using excessively difficult or literary words.",
+      "meaningZh": "使用过于困难的语言或文学语言。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "talk like a book",
+        "ing": "talking like a book",
+        "plural": "talks like a book",
+        "past": "talked like a book",
+        "pp": "talked like a book",
+        "s3": "talks like a book"
+      }
+    },
+    {
+      "text": "talk sense",
+      "pos": "verb",
+      "meaningEn": "To say something true or meaningful to the listener, especially in contrast to nonsense.",
+      "meaningZh": "向听众说一些真实或有意义的话,尤其是与无稽之谈相反。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "talk sense",
+        "ing": "talking sense",
+        "plural": "talks sense",
+        "past": "talked sense",
+        "pp": "talked sense",
+        "s3": "talks sense"
+      }
+    },
+    {
+      "text": "talk shop",
+      "pos": "verb",
+      "meaningEn": "To discuss one's work or hobby; especially, to do so in a way that only insiders would understand, is tedious or boring to the listener, or both.",
+      "meaningZh": "讨论一个人的工作或爱好;特别是,这样做的方式只有内部人才能理解,对听众来说是乏味或无聊的,或者两者兼有。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "talk shop",
+        "ing": "talking shop",
+        "plural": "talks shop",
+        "past": "talked shop",
+        "pp": "talked shop",
+        "s3": "talks shop"
+      }
+    },
+    {
+      "text": "talk through",
+      "pos": "verb",
+      "meaningEn": "To tell step by step how to do something.",
+      "meaningZh": "一步一步地教教如何做一些事情。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "talk through",
+        "ing": "talking through",
+        "plural": "talks through",
+        "past": "talked through",
+        "pp": "talked through",
+        "s3": "talks through"
+      }
+    },
+    {
+      "text": "talk through one's hat",
+      "pos": "verb",
+      "meaningEn": "To speak lacking expertise, authority, or knowledge; to invent or fabricate facts.",
+      "meaningZh": "发表缺乏专门知识、权威或知识的言论;发明或捏造事实。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "talk through one's hat",
+        "ing": "talking through one's hat",
+        "plural": "talks through one's hat",
+        "past": "talked through one's hat",
+        "pp": "talked through one's hat",
+        "s3": "talks through one's hat"
+      }
+    },
+    {
+      "text": "yeah way",
+      "pos": "intj",
+      "meaningEn": "Contradicts a previously said \"no way\".",
+      "meaningZh": "之前所说的\"不行\"是矛盾的",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "yeah way"
+      }
+    },
+    {
+      "text": "abandoned",
+      "pos": "adj",
+      "meaningEn": "Having given oneself up to vice; immoral; extremely wicked, or sinning without restraint; irreclaimably wicked.",
+      "meaningZh": "被抛弃的；无约束的；恣意放荡的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "abandoned",
+        "past": "abandoned",
+        "pp": "abandoned"
+      }
+    },
+    {
+      "text": "able",
+      "pos": "adj",
+      "meaningEn": "Having the necessary powers or the needed resources to accomplish a task.",
+      "meaningZh": "能干的；能够的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "able"
+      }
+    },
+    {
+      "text": "absurd",
+      "pos": "adj",
+      "meaningEn": "Contrary to reason or propriety; obviously and flatly opposed to manifest truth; inconsistent with the plain dictates of common sense; logically contradictory; nonsensical; ridiculous; silly.",
+      "meaningZh": "荒谬的；不合理的；可笑的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "absurd",
+        "plural": "absurds"
+      }
+    },
+    {
+      "text": "abundant",
+      "pos": "adj",
+      "meaningEn": "Fully sufficient; found in copious supply; in great quantity; overflowing.",
+      "meaningZh": "丰富的；充分的；大量的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "abundant"
+      }
+    },
+    {
+      "text": "accept",
+      "pos": "verb",
+      "meaningEn": "To receive, especially with a consent, with favour, or with approval.",
+      "meaningZh": "接受；承认；同意",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "accept",
+        "pp": "accepted",
+        "past": "accepted",
+        "ing": "accepting",
+        "s3": "accepts"
+      }
+    },
+    {
+      "text": "accepted",
+      "pos": "adj",
+      "meaningEn": "Generally approved, believed, or recognized.",
+      "meaningZh": "公认的；一般承认的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "accepted",
+        "pp": "accepted",
+        "past": "accepted"
+      }
+    },
+    {
+      "text": "accessory",
+      "pos": "adj",
+      "meaningEn": "Having a secondary, supplementary or subordinate function by accompanying as a subordinate; aiding in a secondary way; being additional; contributing or being contributory.",
+      "meaningZh": "附件；零件；附加物",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "accessory",
+        "plural": "accessories"
+      }
+    },
+    {
+      "text": "according",
+      "pos": "adj",
+      "meaningEn": "Agreeing; in agreement or harmony; harmonious.",
+      "meaningZh": "相符的；根据...而定的；相应地",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "according"
+      }
+    },
+    {
+      "text": "activate",
+      "pos": "verb",
+      "meaningEn": "To encourage development or induce increased activity; to stimulate.",
+      "meaningZh": "使活动；使激活；正式建成",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "activate",
+        "pp": "activated",
+        "ing": "activating",
+        "s3": "activates",
+        "past": "activated"
+      }
+    },
+    {
+      "text": "actually",
+      "pos": "adv",
+      "meaningEn": "In act or in fact; really; in truth; positively.",
+      "meaningZh": "事实上；竟然；如今",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "actually"
+      }
+    },
+    {
+      "text": "add",
+      "pos": "verb",
+      "meaningEn": "To join or unite so as to increase the number, augment the quantity, or enlarge the magnitude, or so as to form into one aggregate.",
+      "meaningZh": "增加；添加；附带说明",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "add",
+        "past": "added",
+        "pp": "added",
+        "ing": "adding",
+        "s3": "adds"
+      }
+    },
+    {
+      "text": "additionally",
+      "pos": "adv",
+      "meaningEn": "By way of addition; in addition to; also.",
+      "meaningZh": "另外；此外",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "additionally"
+      }
+    },
+    {
+      "text": "adequately",
+      "pos": "adv",
+      "meaningEn": "In an adequate manner.",
+      "meaningZh": "足够地；适当地",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "adequately"
+      }
+    },
+    {
+      "text": "adhere",
+      "pos": "verb",
+      "meaningEn": "To stick fast or cleave, as a glutinous substance does; to become joined or united.",
+      "meaningZh": "依附；粘着；坚持",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "adhere",
+        "pp": "adhered",
+        "ing": "adhering",
+        "past": "adhered",
+        "s3": "adheres"
+      }
+    },
+    {
+      "text": "adjacent",
+      "pos": "adj",
+      "meaningEn": "Lying next to, close, or contiguous; neighboring; bordering on.",
+      "meaningZh": "毗连的；邻近的；连接的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "adjacent"
+      }
+    }
+  ],
+  "generator": {
+    "version": "1.0.0",
+    "builtAt": "2026-12-11T04:27:52.558686Z",
+    "lexicons": {
+      "kaikki": "kaikki_en_mini.jsonl",
+      "ecdict": "ecdict.csv"
+    },
+    "mt": "opus-mt-en-zh (CTranslate2, offline)"
+  }
+}
