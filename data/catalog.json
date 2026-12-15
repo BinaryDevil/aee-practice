@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-14T02:28:16.098925Z",
+  "generatedAt": "2026-12-15T08:45:49.828050Z",
   "episodes": [
+    {
+      "number": 2739,
+      "title": "Is Being an Influencer a Real Job?",
+      "pubDate": "2026-12-15T06:00:00",
+      "durationSec": 1375
+    },
+    {
+      "number": 2738,
+      "title": "Should You Say Speak or Speak Out?",
+      "pubDate": "2026-12-14T06:00:00",
+      "durationSec": 1418
+    },
     {
       "number": 2737,
       "title": "Making Friends in English Part 2: How to Move From Small Talk to Friendship",
@@ -348,18 +360,6 @@
       "title": "Conversation Coaching Part 3: Need to Pivot?",
       "pubDate": "2026-09-02T05:00:00",
       "durationSec": 1430
-    },
-    {
-      "number": 2679,
-      "title": "Surprising Ways We Use \"Practice\" in English",
-      "pubDate": "2026-09-01T05:00:00",
-      "durationSec": 1064
-    },
-    {
-      "number": 2678,
-      "title": "Why and How to Connect Over Sleep in English",
-      "pubDate": "2026-08-31T05:00:00",
-      "durationSec": 1230
     }
   ]
 }

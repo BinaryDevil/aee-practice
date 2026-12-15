@@ -1,0 +1,793 @@
+{
+  "schemaVersion": 1,
+  "number": 2738,
+  "guid": "8ec4c346-e957-11f1-afee-93ebcc0e0930",
+  "title": "Should You Say Speak or Speak Out?",
+  "subtitle": "How do you know when to add \"out\" and when not to?",
+  "pubDate": "2026-12-14T06:00:00",
+  "durationSec": 1418,
+  "audioUrl": "https://traffic.megaphone.fm/ALLE1605240275.mp3",
+  "episodeUrl": "https://www.allearsenglish.com/fluencyscore",
+  "blogUrl": null,
+  "transcriptSource": "whisper:small.en",
+  "items": [
+    {
+      "id": "speak-out",
+      "text": "speak out",
+      "display": "speak out",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 37,
+      "pos": "verb",
+      "ipa": null,
+      "tags": [
+        "idiomatic"
+      ],
+      "meaningEn": "To assert or promote one's opinion; to make one's thoughts known.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "主张或促进自己的意见;宣传自己的思想。",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 297.37,
+          "end": 298.09,
+          "sentence": "Shout out, speak out.",
+          "sentenceZh": "大声喊 大声喊",
+          "sentenceZhSource": "mt",
+          "answer": "speak out",
+          "answerStart": 11,
+          "answerEnd": 20,
+          "answerForm": "base"
+        },
+        {
+          "start": 478.45,
+          "end": 479.23,
+          "sentence": "So speak out.",
+          "sentenceZh": "说吧",
+          "sentenceZhSource": "mt",
+          "answer": "speak out",
+          "answerStart": 3,
+          "answerEnd": 12,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "speak out",
+        "past": "spoke out",
+        "ing": "speaking out",
+        "pp": "spoken out",
+        "s3": "speaks out"
+      },
+      "examples": [
+        "You should learn to speak out in meetings with your boss."
+      ],
+      "synonyms": [],
+      "concept": false,
+      "rank": 1
+    },
+    {
+      "id": "speak-up",
+      "text": "speak up",
+      "display": "speak up",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 31,
+      "pos": "verb",
+      "ipa": "/ˌspiːk ˈʌp/",
+      "tags": [
+        "idiomatic"
+      ],
+      "meaningEn": "To make oneself or one's opinions known; to advocate or assert oneself.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "宣传自己或自己的意见;倡导或主张自己的意见。",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 586.69,
+          "end": 589.51,
+          "sentence": "So Aubrey, what is the difference between speak up and",
+          "sentenceZh": "Aubrey 说话和说话有什么区别?",
+          "sentenceZhSource": "mt",
+          "answer": "speak up",
+          "answerStart": 42,
+          "answerEnd": 50,
+          "answerForm": "base"
+        },
+        {
+          "start": 599.39,
+          "end": 599.97,
+          "sentence": "oh, speak up.",
+          "sentenceZh": "说吧",
+          "sentenceZhSource": "mt",
+          "answer": "speak up",
+          "answerStart": 4,
+          "answerEnd": 12,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "speak up",
+        "past": "spoke up",
+        "ing": "speaking up",
+        "pp": "spoken up",
+        "s3": "speaks up"
+      },
+      "examples": [
+        "I feel that somebody has to speak up for those oppressed by the system.",
+        "Speak up if I'm bothering you."
+      ],
+      "synonyms": [],
+      "concept": false,
+      "rank": 2
+    },
+    {
+      "id": "call-out",
+      "text": "call out",
+      "display": "call out",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 23,
+      "pos": "verb",
+      "ipa": null,
+      "tags": [
+        "idiomatic",
+        "transitive"
+      ],
+      "meaningEn": "To specify, especially in detail.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "懟 /怼",
+      "meaningZhSource": "kaikki",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 670.75,
+          "end": 673.55,
+          "sentence": "So for example, he called his coworkers out for taking",
+          "sentenceZh": "例如,他叫同事出去吃",
+          "sentenceZhSource": "mt",
+          "answer": "called his coworkers out",
+          "answerStart": 19,
+          "answerEnd": 43,
+          "answerForm": "other"
+        },
+        {
+          "start": 695.93,
+          "end": 697.31,
+          "sentence": "Or you might call yourself out, right?",
+          "sentenceZh": "或者你可能叫自己出来,对不对?",
+          "sentenceZhSource": "mt",
+          "answer": "call yourself out",
+          "answerStart": 13,
+          "answerEnd": 30,
+          "answerForm": "other"
+        }
+      ],
+      "inflections": {
+        "base": "call out",
+        "pp": "called out",
+        "past": "called out",
+        "ing": "calling out",
+        "plural": "calls out",
+        "s3": "calls out"
+      },
+      "examples": [
+        "They call out 304 stainless steel in the drawing, but the part was made from aluminum."
+      ],
+      "synonyms": [],
+      "concept": false,
+      "rank": 3
+    },
+    {
+      "id": "blurt-out",
+      "text": "blurt out",
+      "display": "blurt out",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 13,
+      "pos": "verb",
+      "ipa": "blə:t aut",
+      "tags": [
+        "idiomatic"
+      ],
+      "meaningEn": "To say suddenly, without thinking",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "突然地说, 毫不思考地",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": "因为高兴或紧张而不假思索地脱口而出；直言不讳",
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 796.55,
+          "end": 799.71,
+          "sentence": "So for example, I blurted out the surprise party before the",
+          "sentenceZh": "比如说,我之前就把惊喜派对 模糊了",
+          "sentenceZhSource": "mt",
+          "answer": "blurted out",
+          "answerStart": 18,
+          "answerEnd": 29,
+          "answerForm": "past"
+        },
+        {
+          "start": 800.73,
+          "end": 802.95,
+          "sentence": "So have you ever blurted out a surprise,",
+          "sentenceZh": "所以,你有没有模糊 出一个惊喜,",
+          "sentenceZhSource": "mt",
+          "answer": "blurted out",
+          "answerStart": 17,
+          "answerEnd": 28,
+          "answerForm": "past"
+        }
+      ],
+      "inflections": {
+        "base": "blurt out",
+        "past": "blurted out",
+        "ing": "blurting out",
+        "pp": "blurted out",
+        "s3": "blurts out"
+      },
+      "examples": [
+        "When in court, it is inadvisable to blurt out the first thing you think of. Instead, take time to construct coherent sentences."
+      ],
+      "synonyms": [],
+      "concept": false,
+      "rank": 4
+    },
+    {
+      "id": "when-it-comes-to",
+      "text": "when it comes to",
+      "display": "when it comes to",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 7,
+      "pos": "prep",
+      "ipa": null,
+      "tags": [
+        "idiomatic"
+      ],
+      "meaningEn": "as for; with regard to",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "相对于; 相对于",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 1110.19,
+          "end": 1112.71,
+          "sentence": "especially when it comes to spoken English, right?",
+          "sentenceZh": "特别是说英语,对吧?",
+          "sentenceZhSource": "mt",
+          "answer": "when it comes to",
+          "answerStart": 11,
+          "answerEnd": 27,
+          "answerForm": "base"
+        },
+        {
+          "start": 1210.55,
+          "end": 1211.69,
+          "sentence": "What about when it comes to connection?",
+          "sentenceZh": "那么,当它涉及到连接呢?",
+          "sentenceZhSource": "mt",
+          "answer": "when it comes to",
+          "answerStart": 11,
+          "answerEnd": 27,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "when it comes to"
+      },
+      "examples": [
+        "I’d prefer to keep things straightforward and stick in the lovely, tasty yolks, too. After all, there’s no such thing as too rich when it comes to brownies.",
+        "Researchers believe automated coupling would save time and cost, but there are questions about the return on investment when it comes to retrofitting old wagons."
+      ],
+      "synonyms": [],
+      "concept": false,
+      "rank": 5
+    },
+    {
+      "id": "make-a-scene",
+      "text": "make a scene",
+      "display": "make a scene",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 7,
+      "pos": "verb",
+      "ipa": null,
+      "tags": [
+        "idiomatic"
+      ],
+      "meaningEn": "To bring unnecessary attention to oneself, especially through a public expression of tumultuous emotion.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "使自己受到不必要的关注,特别是通过公开表达混乱的情绪。",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 886.63,
+          "end": 889.25,
+          "sentence": "I didn't want to make a scene, but I'll speak out if it happens again.",
+          "sentenceZh": "我不想大吵大闹 但如果再发生 我会说出来的",
+          "sentenceZhSource": "mt",
+          "answer": "make a scene",
+          "answerStart": 17,
+          "answerEnd": 29,
+          "answerForm": "base"
+        },
+        {
+          "start": 1025.55,
+          "end": 1027.39,
+          "sentence": "And then I said, I didn't want to make a scene.",
+          "sentenceZh": "然后我说 我不想大吵大闹",
+          "sentenceZhSource": "mt",
+          "answer": "make a scene",
+          "answerStart": 34,
+          "answerEnd": 46,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "make a scene",
+        "pp": "made a scene",
+        "past": "made a scene",
+        "ing": "making a scene",
+        "s3": "makes a scene"
+      },
+      "examples": [
+        "I saw, though he tried to conceal it, that he was very much hurt at your behaviour, and I was sure, by his looks, that he did not think my jealous apprehension groundless; however, he protested he did, and persuaded me not to make a scene by arriving her in the middle of the night […]",
+        "The next time I saw Miss Churm after this incident she surprised me greatly by making a scene about it—she accused me of having wished to humiliate her."
+      ],
+      "synonyms": [],
+      "concept": false,
+      "rank": 6
+    }
+  ],
+  "distractors": [
+    {
+      "text": "call for",
+      "pos": "verb",
+      "meaningEn": "To shout out in order to summon.",
+      "meaningZh": "为了召唤而大声叫喊",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "call for",
+        "pp": "called for",
+        "past": "called for",
+        "ing": "calling for",
+        "plural": "calls for",
+        "s3": "calls for"
+      }
+    },
+    {
+      "text": "call in",
+      "pos": "verb",
+      "meaningEn": "To communicate with a base etc, by telephone.",
+      "meaningZh": "与基地等进行电话联系。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "call in",
+        "pp": "called in",
+        "past": "called in",
+        "ing": "calling in",
+        "plural": "calls in",
+        "s3": "calls in"
+      }
+    },
+    {
+      "text": "call on",
+      "pos": "verb",
+      "meaningEn": "To visit; to pay a call to.",
+      "meaningZh": "探访;打电话。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "call on",
+        "pp": "called on",
+        "past": "called on",
+        "ing": "calling on",
+        "plural": "calls on",
+        "s3": "calls on"
+      }
+    },
+    {
+      "text": "call back",
+      "pos": "verb",
+      "meaningEn": "To request someone's return; to bring back or restore; to recall.",
+      "meaningZh": "要求某人返回;带回或恢复;召回。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "call back",
+        "pp": "called back",
+        "past": "called back",
+        "ing": "calling back",
+        "plural": "calls back",
+        "s3": "calls back"
+      }
+    },
+    {
+      "text": "call down",
+      "pos": "verb",
+      "meaningEn": "To lower by official proclamation.",
+      "meaningZh": "以官方公告降级。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "call down",
+        "pp": "called down",
+        "past": "called down",
+        "ing": "calling down",
+        "plural": "calls down",
+        "s3": "calls down"
+      }
+    },
+    {
+      "text": "call up",
+      "pos": "verb",
+      "meaningEn": "To retrieve from personal or computer memory.",
+      "meaningZh": "从个人或计算机记忆中检索。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "call up",
+        "pp": "called up",
+        "past": "called up",
+        "ing": "calling up",
+        "plural": "calls up",
+        "s3": "calls up"
+      }
+    },
+    {
+      "text": "call it a day",
+      "pos": "verb",
+      "meaningEn": "To cease an activity.",
+      "meaningZh": "停止一项活动。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "call it a day",
+        "pp": "called it a day",
+        "past": "called it a day",
+        "ing": "calling it a day",
+        "plural": "calls it a day",
+        "s3": "calls it a day"
+      }
+    },
+    {
+      "text": "call someone's number",
+      "pos": "verb",
+      "meaningEn": "To be assigned to carry the ball at the start of a play.",
+      "meaningZh": "被指派在播放开始时携带球。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "call someone's number",
+        "pp": "called someone's number",
+        "past": "called someone's number",
+        "ing": "calling someone's number",
+        "plural": "calls someone's number",
+        "s3": "calls someone's number"
+      }
+    },
+    {
+      "text": "call a cab",
+      "pos": "verb",
+      "meaningEn": "To raise one's arm to maintain balance while riding.",
+      "meaningZh": "举起手臂 保持骑马时的平衡",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "call a cab",
+        "pp": "called a cab",
+        "past": "called a cab",
+        "ing": "calling a cab",
+        "plural": "calls a cab",
+        "s3": "calls a cab"
+      }
+    },
+    {
+      "text": "call an audible",
+      "pos": "verb",
+      "meaningEn": "To change the play at the line of scrimmage by yelling out a new one.",
+      "meaningZh": "来改变场面的剧情 通过喊出一个新的剧情。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "call an audible",
+        "pp": "called an audible",
+        "past": "called an audible",
+        "ing": "calling an audible",
+        "plural": "calls an audible",
+        "s3": "calls an audible"
+      }
+    },
+    {
+      "text": "make up",
+      "pos": "verb",
+      "meaningEn": "To constitute, to compose.",
+      "meaningZh": "組成 /组成；補上 /补上",
+      "meaningZhSource": "kaikki",
+      "inflections": {
+        "base": "make up",
+        "pp": "made up",
+        "past": "made up",
+        "ing": "making up",
+        "s3": "makes up"
+      }
+    },
+    {
+      "text": "make out",
+      "pos": "verb",
+      "meaningEn": "To draw up, to designate.",
+      "meaningZh": "起草,指定。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "make out",
+        "pp": "made out",
+        "past": "made out",
+        "ing": "making out",
+        "s3": "makes out"
+      }
+    },
+    {
+      "text": "make away with",
+      "pos": "verb",
+      "meaningEn": "To steal; to escape with ill-gotten gains.",
+      "meaningZh": "偷盗;以不义之财逃脱。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "make away with",
+        "pp": "made away with",
+        "past": "made away with",
+        "ing": "making away with",
+        "s3": "makes away with"
+      }
+    },
+    {
+      "text": "make for",
+      "pos": "verb",
+      "meaningEn": "To set out to go; to move towards.",
+      "meaningZh": "准备出发 向前走",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "make for",
+        "pp": "made for",
+        "past": "made for",
+        "ing": "making for",
+        "s3": "makes for"
+      }
+    },
+    {
+      "text": "make good",
+      "pos": "verb",
+      "meaningEn": "To achieve substantial success in life, often in business.",
+      "meaningZh": "为了在生活中取得重大成功,往往是在商业领域。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "make good",
+        "pp": "made good",
+        "past": "made good",
+        "ing": "making good",
+        "s3": "makes good"
+      }
+    },
+    {
+      "text": "make over",
+      "pos": "verb",
+      "meaningEn": "To renovate or to convert to a different use, particularly houses, offices, or rooms within them.",
+      "meaningZh": "翻新或改用其他用途,特别是房屋、办公室或室内。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "make over",
+        "pp": "made over",
+        "past": "made over",
+        "ing": "making over",
+        "s3": "makes over"
+      }
+    },
+    {
+      "text": "make a move",
+      "pos": "verb",
+      "meaningEn": "To take action.",
+      "meaningZh": "采取行动。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "make a move",
+        "pp": "made a move",
+        "past": "made a move",
+        "ing": "making a move",
+        "s3": "makes a move"
+      }
+    },
+    {
+      "text": "make it",
+      "pos": "verb",
+      "meaningEn": "To succeed in doing something, for example in reaching a place, going somewhere, attending an event, arriving in time for something, adding to one's schedule or itinerary, or in getting where one wants to be in one's life or career, which sometimes means becoming or wanting to become successful or famous.",
+      "meaningZh": "例如,在到达某个地方、去某个地方、参加某一活动、及时赶到某事、增加某人的日程或行程、或到达某人希望进入其生活或职业生涯的地方方面取得成功,有时这意味着要成功或希望成功或出名。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "make it",
+        "pp": "made it",
+        "past": "made it",
+        "ing": "making it",
+        "s3": "makes it"
+      }
+    },
+    {
+      "text": "make sense",
+      "pos": "verb",
+      "meaningEn": "To be sensible, coherent, reasonable.",
+      "meaningZh": "理智、连贯、合理。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "make sense",
+        "pp": "made sense",
+        "past": "made sense",
+        "ing": "making sense",
+        "s3": "makes sense"
+      }
+    },
+    {
+      "text": "make sure",
+      "pos": "verb",
+      "meaningEn": "To ensure that something specific happens, is done etc., or of something happening.",
+      "meaningZh": "确保某事具体发生, 做等, 或某事发生。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "make sure",
+        "pp": "made sure",
+        "past": "made sure",
+        "ing": "making sure",
+        "s3": "makes sure"
+      }
+    },
+    {
+      "text": "make way",
+      "pos": "verb",
+      "meaningEn": "To make progress.",
+      "meaningZh": "取得进展。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "make way",
+        "pp": "made way",
+        "past": "made way",
+        "ing": "making way",
+        "s3": "makes way"
+      }
+    },
+    {
+      "text": "make a mockery of",
+      "pos": "verb",
+      "meaningEn": "To mock; to ridicule or imitate, often to express contempt.",
+      "meaningZh": "嘲笑;嘲笑或模仿,往往表示蔑视。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "make a mockery of",
+        "pp": "made a mockery of",
+        "past": "made a mockery of",
+        "ing": "making a mockery of",
+        "s3": "makes a mockery of"
+      }
+    },
+    {
+      "text": "make believe",
+      "pos": "verb",
+      "meaningEn": "To pretend or imagine.",
+      "meaningZh": "假装或想象。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "make believe",
+        "pp": "made believe",
+        "past": "made believe",
+        "ing": "making believe",
+        "s3": "makes believe"
+      }
+    },
+    {
+      "text": "make do",
+      "pos": "verb",
+      "meaningEn": "To survive, get by, or use whatever is available.",
+      "meaningZh": "为了生存,通过,或使用 任何可用的。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "make do",
+        "pp": "made do",
+        "past": "made do",
+        "ing": "making do",
+        "s3": "makes do"
+      }
+    },
+    {
+      "text": "speak for",
+      "pos": "verb",
+      "meaningEn": "To speak on somebody's behalf.",
+      "meaningZh": "代表某人说话",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak for",
+        "past": "spoke for",
+        "ing": "speaking for",
+        "pp": "spoken for",
+        "s3": "speaks for"
+      }
+    },
+    {
+      "text": "speak to",
+      "pos": "verb",
+      "meaningEn": "To give evidence regarding something; to attest or provide evidence for; to bespeak.",
+      "meaningZh": "提供某些证据; 证明或提供证据; 否认。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak to",
+        "past": "spoke to",
+        "ing": "speaking to",
+        "pp": "spoken to",
+        "s3": "speaks to"
+      }
+    },
+    {
+      "text": "speak by the card",
+      "pos": "verb",
+      "meaningEn": "To speak from accurate information, without guessing.",
+      "meaningZh": "从准确的信息说话,没有猜测。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak by the card",
+        "past": "spoke by the card",
+        "ing": "speaking by the card",
+        "pp": "spoken by the card",
+        "s3": "speaks by the card"
+      }
+    },
+    {
+      "text": "speak down to",
+      "pos": "verb",
+      "meaningEn": "To speak to another person in a demeaning or patronizing way.",
+      "meaningZh": "以贬低或傲慢的方式与他人交谈。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak down to",
+        "past": "spoke down to",
+        "ing": "speaking down to",
+        "pp": "spoken down to",
+        "s3": "speaks down to"
+      }
+    },
+    {
+      "text": "speak highly",
+      "pos": "verb",
+      "meaningEn": "To praise.",
+      "meaningZh": "赞美",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak highly",
+        "past": "spoke highly",
+        "ing": "speaking highly",
+        "pp": "spoken highly",
+        "s3": "speaks highly"
+      }
+    },
+    {
+      "text": "speak ill of",
+      "pos": "verb",
+      "meaningEn": "To vilify; to defame; to criticize.",
+      "meaningZh": "诽谤;诽谤;批评。",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "speak ill of",
+        "past": "spoke ill of",
+        "ing": "speaking ill of",
+        "pp": "spoken ill of",
+        "s3": "speaks ill of"
+      }
+    }
+  ],
+  "generator": {
+    "version": "1.0.0",
+    "builtAt": "2026-12-15T08:45:45.962048Z",
+    "lexicons": {
+      "kaikki": "kaikki_en_mini.jsonl",
+      "ecdict": "ecdict.csv"
+    },
+    "mt": "opus-mt-en-zh (CTranslate2, offline)"
+  }
+}

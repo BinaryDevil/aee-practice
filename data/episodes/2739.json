@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "number": 2739,
+  "guid": "ab860f62-e957-11f1-a865-b74ce6f71ca8",
+  "title": "Is Being an Influencer a Real Job?",
+  "subtitle": "Chime in with your opinion on this topic in English",
+  "pubDate": "2026-12-15T06:00:00",
+  "durationSec": 1375,
+  "audioUrl": "https://traffic.megaphone.fm/ALLE4556252393.mp3",
+  "episodeUrl": "https://www.allearsenglish.com/fluencyscore",
+  "blogUrl": null,
+  "transcriptSource": "whisper:small.en",
+  "items": [
+    {
+      "id": "here-to-stay",
+      "text": "here to stay",
+      "display": "here to stay",
+      "kind": "expression",
+      "origin": "transcript",
+      "score": 23,
+      "pos": "adj",
+      "ipa": null,
+      "tags": [
+        "idiomatic"
+      ],
+      "meaningEn": "Present, and set to remain permanently.",
+      "meaningEnSource": "kaikki",
+      "meaningZh": "现身,并准备 永久保持。",
+      "meaningZhSource": "mt",
+      "meaningZhAlt": null,
+      "teacherNote": null,
+      "occurrences": [
+        {
+          "start": 432.39,
+          "end": 434.83,
+          "sentence": "Is it here to stay or is this going to go away?",
+          "sentenceZh": "是要留下来还是要离开?",
+          "sentenceZhSource": "mt",
+          "answer": "here to stay",
+          "answerStart": 6,
+          "answerEnd": 18,
+          "answerForm": "base"
+        },
+        {
+          "start": 806.51,
+          "end": 808.01,
+          "sentence": "Influencers are here to stay.",
+          "sentenceZh": "影响者是在这里停留。",
+          "sentenceZhSource": "mt",
+          "answer": "here to stay",
+          "answerStart": 16,
+          "answerEnd": 28,
+          "answerForm": "base"
+        }
+      ],
+      "inflections": {
+        "base": "here to stay"
+      },
+      "examples": [
+        "Love is like something special / Compared to none, it's purely celestial / The game of love and life is here to stay / Day by day, your heart will find a way to win",
+        "We are in a drought of famous influencers, and it may be here to stay. People just aren’t breaking through online the way they used to, becoming household names and garnering real, mainstream fame."
+      ],
+      "synonyms": [],
+      "concept": false,
+      "rank": 1
+    }
+  ],
+  "distractors": [
+    {
+      "text": "here for it",
+      "pos": "adj",
+      "meaningEn": "Enthusiastic regarding something, and eager for more; extremely supportive.",
+      "meaningZh": "热衷于追求更多 极度支持",
+      "meaningZhSource": "mt",
+      "inflections": {
+        "base": "here for it"
+      }
+    },
+    {
+      "text": "able",
+      "pos": "adj",
+      "meaningEn": "Having the necessary powers or the needed resources to accomplish a task.",
+      "meaningZh": "能干的；能够的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "able"
+      }
+    },
+    {
+      "text": "according",
+      "pos": "adj",
+      "meaningEn": "Agreeing; in agreement or harmony; harmonious.",
+      "meaningZh": "相符的；根据...而定的；相应地",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "according"
+      }
+    },
+    {
+      "text": "back",
+      "pos": "adj",
+      "meaningEn": "At or near the rear.",
+      "meaningZh": "后面的；使后退；支持",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "back",
+        "pp": "backed",
+        "plural": "backs",
+        "past": "backed",
+        "ing": "backing",
+        "s3": "backs"
+      }
+    },
+    {
+      "text": "bad",
+      "pos": "adj",
+      "meaningEn": "Of low quality.",
+      "meaningZh": "坏的；坏；坏地",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "bad"
+      }
+    },
+    {
+      "text": "big",
+      "pos": "adj",
+      "meaningEn": "Of great size, large.",
+      "meaningZh": "大的；重要的；大量地",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "big"
+      }
+    },
+    {
+      "text": "black",
+      "pos": "adj",
+      "meaningEn": "Absorbing all light and reflecting none; dark and hueless.",
+      "meaningZh": "黑色；黑颜料；黑色的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "black",
+        "plural": "blacks",
+        "past": "blacked",
+        "pp": "blacked",
+        "ing": "blacking",
+        "s3": "blacks"
+      }
+    },
+    {
+      "text": "certain",
+      "pos": "adj",
+      "meaningEn": "Sure in one's mind, positive; absolutely confident in the truth of something.",
+      "meaningZh": "确定的；某一个的；必然的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "certain"
+      }
+    },
+    {
+      "text": "clear",
+      "pos": "adj",
+      "meaningEn": "Transparent in colour.",
+      "meaningZh": "清楚的；明确的；澄清的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "clear",
+        "pp": "cleared",
+        "past": "cleared",
+        "ing": "clearing",
+        "s3": "clears"
+      }
+    },
+    {
+      "text": "different",
+      "pos": "adj",
+      "meaningEn": "Not the same; exhibiting a difference.",
+      "meaningZh": "不同的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "different"
+      }
+    },
+    {
+      "text": "early",
+      "pos": "adj",
+      "meaningEn": "At a time in advance of the usual or expected event.",
+      "meaningZh": "早的；早熟的；很早",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "early"
+      }
+    },
+    {
+      "text": "easy",
+      "pos": "adj",
+      "meaningEn": "Comfortable; at ease.",
+      "meaningZh": "容易的；缓缓的；舒适的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "easy"
+      }
+    },
+    {
+      "text": "economic",
+      "pos": "adj",
+      "meaningEn": "Pertaining to an economy.",
+      "meaningZh": "经济上的；实用的；节省的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "economic"
+      }
+    },
+    {
+      "text": "else",
+      "pos": "adj",
+      "meaningEn": "Other; in addition to previously mentioned items.",
+      "meaningZh": "别的；其他的；另外",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "else"
+      }
+    },
+    {
+      "text": "even",
+      "pos": "adj",
+      "meaningEn": "Flat and level.",
+      "meaningZh": "平坦的；相等的；连贯的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "even",
+        "ing": "evening",
+        "past": "evened",
+        "s3": "evens",
+        "pp": "evened"
+      }
+    },
+    {
+      "text": "ever",
+      "pos": "adj",
+      "meaningEn": "Occurring at any time, occurring even but once during a timespan.",
+      "meaningZh": "曾经；究竟；永远",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "ever"
+      }
+    },
+    {
+      "text": "far",
+      "pos": "adj",
+      "meaningEn": "Distant; remote in space.",
+      "meaningZh": "远的；久远的；遥远的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "far"
+      }
+    },
+    {
+      "text": "federal",
+      "pos": "adj",
+      "meaningEn": "Pertaining to a league or treaty; derived from an agreement or covenant between parties, especially between nations.",
+      "meaningZh": "联邦的；联合的；同盟的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "federal"
+      }
+    },
+    {
+      "text": "first",
+      "pos": "adj",
+      "meaningEn": "Preceding all others of a series or kind; the ordinal of one; earliest.",
+      "meaningZh": "首先；第一；优先",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "first"
+      }
+    },
+    {
+      "text": "former",
+      "pos": "adj",
+      "meaningEn": "Previous.",
+      "meaningZh": "从前的；前者的；起形成作用的人(或物)",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "former",
+        "plural": "formers"
+      }
+    },
+    {
+      "text": "free",
+      "pos": "adj",
+      "meaningEn": "Unconstrained.",
+      "meaningZh": "自由的；享受政治权力的；允许的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "free",
+        "pp": "freed",
+        "ing": "freeing",
+        "past": "freed",
+        "s3": "frees"
+      }
+    },
+    {
+      "text": "full",
+      "pos": "adj",
+      "meaningEn": "Containing the maximum possible amount that can fit in the space available.",
+      "meaningZh": "全部；完整；充满的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "full"
+      }
+    },
+    {
+      "text": "good",
+      "pos": "adj",
+      "meaningEn": "Acting in the interest of what is beneficial, ethical, or moral.",
+      "meaningZh": "善行；好处；利益",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "good"
+      }
+    },
+    {
+      "text": "hard",
+      "pos": "adj",
+      "meaningEn": "Solid and firm.",
+      "meaningZh": "坚硬的；硬的；难的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "hard"
+      }
+    },
+    {
+      "text": "high",
+      "pos": "adj",
+      "meaningEn": "Very elevated; extending or being far above a base; tall; lofty.",
+      "meaningZh": "高度；高处；高的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "high",
+        "plural": "highs"
+      }
+    },
+    {
+      "text": "human",
+      "pos": "adj",
+      "meaningEn": "Of or belonging to the species Homo sapiens or its closest relatives.",
+      "meaningZh": "人；人类；人类的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "human",
+        "plural": "humans"
+      }
+    },
+    {
+      "text": "important",
+      "pos": "adj",
+      "meaningEn": "Having relevant and crucial value; having import.",
+      "meaningZh": "重要的；有地位的；大量的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "important"
+      }
+    },
+    {
+      "text": "international",
+      "pos": "adj",
+      "meaningEn": "Between or among nations.",
+      "meaningZh": "国际的；国别设定",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "international",
+        "plural": "internationals"
+      }
+    },
+    {
+      "text": "just",
+      "pos": "adj",
+      "meaningEn": "Factually right, correct; factual.",
+      "meaningZh": "正直的；合理的；正确的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "just"
+      }
+    },
+    {
+      "text": "large",
+      "pos": "adj",
+      "meaningEn": "Of considerable or relatively great size or extent.",
+      "meaningZh": "大的；大量的；宽大的",
+      "meaningZhSource": "ecdict",
+      "inflections": {
+        "base": "large"
+      }
+    }
+  ],
+  "generator": {
+    "version": "1.0.0",
+    "builtAt": "2026-12-15T08:42:15.377825Z",
+    "lexicons": {
+      "kaikki": "kaikki_en_mini.jsonl",
+      "ecdict": "ecdict.csv"
+    },
+    "mt": "opus-mt-en-zh (CTranslate2, offline)"
+  }
+}
