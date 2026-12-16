@@ -1,6 +1,12 @@
 {
-  "generatedAt": "2026-12-16T05:02:10.228688Z",
+  "generatedAt": "2026-12-16T20:19:50.265431Z",
   "episodes": [
+    {
+      "number": 2740,
+      "title": "You'll REALLY Get Into This Episode",
+      "pubDate": "2026-12-16T06:00:00",
+      "durationSec": 1234
+    },
     {
       "number": 2739,
       "title": "Is Being an Influencer a Real Job?",
@@ -354,12 +360,6 @@
       "title": "Self Awareness Is Key! Acknowledge Your Excitement in English",
       "pubDate": "2026-09-03T05:00:00",
       "durationSec": 1310
-    },
-    {
-      "number": 2680,
-      "title": "Conversation Coaching Part 3: Need to Pivot?",
-      "pubDate": "2026-09-02T05:00:00",
-      "durationSec": 1430
     }
   ]
 }
